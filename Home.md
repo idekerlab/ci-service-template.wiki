@@ -1,5 +1,5 @@
 # Cytoscape Cyberinfrastructure Wiki
-This wiki is a cookbook for creating easy-to-deploy Cytoscape CI services.  For now, this sample is for Python programmers, but this does not mean CI services should be implemented in Python.
+This wiki is a cookbook for creating easy-to-deploy Cytoscape CI services.  For now, this sample is written in Python, but this does not mean CI services should be implemented in Python.
 
 ## Quick Start Guide
 To implement Cytoscape CI services, you need to learn some modern technologies:
