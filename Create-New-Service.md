@@ -42,3 +42,7 @@ def post(self):
 
     return result, 202
 ```
+
+## Further readings
+* [RQ (Redis Queue)](http://python-rq.org/)
+* [Flask-RESTful](https://flask-restful.readthedocs.org/)
