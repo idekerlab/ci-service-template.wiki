@@ -21,7 +21,7 @@ First, let's read the actual code segment of the sample service.  All service co
 2 directories, 9 files
 ```
 
-This directory structure is a typical example of Flask-based RESTful API.  In this template, there is a one simple service module:
+This directory structure is a typical example of Flask-based RESTful API.  In this template, there is a python module implementing simple graph analysis algorithms, such as [PageRank](http://en.wikipedia.org/wiki/PageRank).  Here is the code to accept the __POST__ requests from clients:
 
 __graph_analysys.py__
 ```python
@@ -42,6 +42,14 @@ def post(self):
 
     return result, 202
 ```
+
+The most important line is:
+
+```python
+job = q.enqueue_call(func=self.calculate, args=(graph, {}), result_ttl=RESULT_TIME_TO_LIVE)
+```
+
+
 
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
