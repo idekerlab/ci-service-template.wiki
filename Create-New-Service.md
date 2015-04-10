@@ -121,7 +121,7 @@ res = requests.post(url_hello, data=None, headers=HEADERS)
 print(json.dumps(res.json(), indent=4))
 ```
 
-__JSON example:
+__JSON example:__
 ```json
 {
     "status": "queued", 
