@@ -143,5 +143,41 @@ service_1 |  * Restarting with stat
 
 Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
 
+## Step 4: Test the Service
+* From Web Browser
+    * Simply open this URL: http://192.168.59.103/v1
+    * IP address may be different. You can check boot2docker's IP address by: ```boot2docker ip```
 
+* From command-line
 
+```bash
+~/prog/ci/ci-service-template (master ✔) ᐅ cd
+~  ᐅ curl -v http://192.168.59.103/v1
+* Hostname was NOT found in DNS cache
+*   Trying 192.168.59.103...
+* Connected to 192.168.59.103 (192.168.59.103) port 80 (#0)
+> GET /v1 HTTP/1.1
+> User-Agent: curl/7.37.1
+> Host: 192.168.59.103
+> Accept: */*
+>
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Content-Type: application/json
+< Content-Length: 80
+< Server: Werkzeug/0.10.1 Python/2.7.9
+< Date: Fri, 10 Apr 2015 21:51:30 GMT
+<
+{
+    "serviceName": "Cytoscape CI template service",
+    "version": "0.1.0"
+}
+* Closing connection 0
+```
+
+```json
+{
+    "serviceName": "Cytoscape CI template service", 
+    "version": "0.1.0"
+}
+```
