@@ -76,5 +76,27 @@ OK, now you are ready to use Docker.
 ### Install Docker-Compose
 [Docker Compose](https://docs.docker.com/compose/) (formerly called _fig_) is a tool to setup an application running on multiple containers.  For example, this sample service uses [Redis]() database to manage task queue.  To run the service, you need to run both Redis and your own service server (RESTful API Server implemented with Flask).  With Docker Compose, you can define a multi-container application in a single file.
 
-Please follow [this](https://docs.docker.com/compose/install/) instruction to install Compose to your machine.
+Please follow [this](https://docs.docker.com/compose/install/) instruction to install Compose to your machine.  Then check the installation:
+
+```bash
+~/prog/ci/ci-service-template (master ✔) ᐅ docker-compose --version
+docker-compose 1.1.0
+```
+
+## Step 3: Run the Service
+Once your machine is ready, running the actual service is easy.  Simply type the following command:
+
+```bash
+~/prog/ci/ci-service-template (master ✔) ᐅ docker-compose up
+Creating ciservicetemplate_redis_1...
+Pulling image redis:latest...
+511136ea3c5a: Pull complete
+4f903438061c: Pull complete
+1265e16d0c28: Pull complete
+33b9d52d008c: Pull complete
+
+...
+
+
+```
 
