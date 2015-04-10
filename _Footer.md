@@ -1,3 +1,1 @@
-
-----
-[Back to Home](Home)
+Maintained by Keiichiro Ono (UC, San Diego Trey Ideker Lab)
