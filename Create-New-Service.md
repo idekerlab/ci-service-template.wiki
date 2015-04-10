@@ -101,10 +101,10 @@ class HelloService(restful.Resource):
 
 __service.py__
 ```python
-api.add_resource(Version, '/v1/hello')
+api.add_resource(HelloService, '/v1/hello')
 ```
 
- 
+
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
 * [Flask-RESTful](https://flask-restful.readthedocs.org/)
