@@ -137,8 +137,6 @@ service_1 | 21:34:18
 service_1 | 21:34:18 *** Listening on default...
 service_1 |  * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
 service_1 |  * Restarting with stat
-
-
 ```
 
 Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
@@ -151,7 +149,6 @@ Note that this commands downloads tons of files over the network and takes long 
 * From command-line
 
 ```bash
-~/prog/ci/ci-service-template (master ✔) ᐅ cd
 ~  ᐅ curl -v http://192.168.59.103/v1
 * Hostname was NOT found in DNS cache
 *   Trying 192.168.59.103...
@@ -175,9 +172,17 @@ Note that this commands downloads tons of files over the network and takes long 
 * Closing connection 0
 ```
 
+Once you can get the following JSON data, the sample service is actually working!
+
 ```json
 {
     "serviceName": "Cytoscape CI template service", 
     "version": "0.1.0"
 }
 ```
+
+## Step 5: Use API
+This is a RESTful API and you can access it from virtually any clients.  For your convenience, you can try some of the functions from IPython Notebook.  It is in ___sample-notebooks___ directory.
+
+* [Sample Notebook (Rendered on nbviewer)](http://nbviewer.ipython.org/github/idekerlab/ci-service-template/blob/master/sample-notebooks/task_caller.ipynb)
+* [nbviewer: A simple way to share Jupyter Notebooks](http://nbviewer.ipython.org/)
