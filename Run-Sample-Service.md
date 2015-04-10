@@ -97,6 +97,51 @@ Pulling image redis:latest...
 
 ...
 
+Successfully built a66d20d3f3a2
+Attaching to ciservicetemplate_redis_1, ciservicetemplate_service_1
+redis_1   | 1:C 10 Apr 21:27:37.018 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+redis_1   |                 _._
+redis_1   |            _.-``__ ''-._
+redis_1   |       _.-``    `.  `_.  ''-._           Redis 3.0.0 (00000000/0) 64 bit
+redis_1   |   .-`` .-```.  ```\/    _.,_ ''-._
+redis_1   |  (    '      ,       .-`  | `,    )     Running in standalone mode
+redis_1   |  |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+redis_1   |  |    `-._   `._    /     _.-'    |     PID: 1
+redis_1   |   `-._    `-._  `-./  _.-'    _.-'
+redis_1   |  |`-._`-._    `-.__.-'    _.-'_.-'|
+redis_1   |  |    `-._`-._        _.-'_.-'    |           http://redis.io
+redis_1   |   `-._    `-._`-.__.-'_.-'    _.-'
+redis_1   |  |`-._`-._    `-.__.-'    _.-'_.-'|
+redis_1   |  |    `-._`-._        _.-'_.-'    |
+redis_1   |   `-._    `-._`-.__.-'_.-'    _.-'
+redis_1   |       `-._    `-.__.-'    _.-'
+redis_1   |           `-._        _.-'
+redis_1   |               `-.__.-'
+redis_1   |
+redis_1   | 1:M 10 Apr 21:27:37.019 # Server started, Redis version 3.0.0
+redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo never > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled.
+redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING: The TCP backlog setting of 511 cannot be enforced because /proc/sys/net/core/somaxconn is set to the lower value of 128.
+redis_1   | 1:M 10 Apr 21:27:37.019 * The server is now ready to accept connections on port 6379
+service_1 | 21:34:18 RQ worker started, version 0.5.1
+service_1 | 21:34:18 RQ worker started, version 0.5.1
+service_1 | 21:34:18 RQ worker started, version 0.5.1
+service_1 | 21:34:18 RQ worker started, version 0.5.1
+service_1 | 21:34:18
+service_1 | 21:34:18
+service_1 | 21:34:18
+service_1 | 21:34:18 *** Listening on default...
+service_1 | 21:34:18 *** Listening on default...
+service_1 | 21:34:18 *** Listening on default...
+service_1 | 21:34:18
+service_1 | 21:34:18 *** Listening on default...
+service_1 |  * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
+service_1 |  * Restarting with stat
+
 
 ```
+
+Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
+
+
 
