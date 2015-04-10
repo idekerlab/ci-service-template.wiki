@@ -57,8 +57,9 @@ This line of code actually submits your job to the queue.
 
 In general,　__implementing new service means simply add new Class extending restful.Resource and submit new job to the queue__.
 
-Minimum 
 
+## Toy Example
+Here is a toy example how to add new API as a python module:
 
 __hello_world.py__
 ```python
@@ -99,11 +100,84 @@ class HelloService(restful.Resource):
         return 'Hello ' + name + '!'
 ```
 
+Once new service module is ready, you need to add the actual service URL in _service.py_:
+
 __service.py__
 ```python
 api.add_resource(HelloService, '/v1/hello')
 ```
 
+Now you can call your service:
+
+```python
+import requests
+import json
+
+BASE = 'http://192.168.59.103/v1/'
+HEADERS = {'Content-Type': 'application/json'}
+
+url_hello = BASE + 'hello'
+res = requests.post(url_hello, data=None, headers=HEADERS)
+print(json.dumps(res.json(), indent=4))
+```
+
+__JSON example:
+```json
+{
+    "status": "queued", 
+    "job_id": "65f8eea1-1932-49c0-8510-bcb328f253d7"
+}
+```
+
+and you can check job queue status with the following code:
+
+```python
+url_jobs =  BASE + 'jobs'
+print(url_jobs)
+
+res = requests.get(url_jobs)
+print(json.dumps(res.json(), indent=4))
+```
+
+__Return value:__
+```json
+[
+    {
+        "status": "finished", 
+        "job_id": "dafda728-dfbe-43bb-b385-3f324a7151e5"
+    }, 
+    {
+        "status": "finished", 
+        "job_id": "c042d2fe-6821-4e4f-931b-4c36e021713a"
+    }, 
+    {
+        "status": "finished", 
+        "job_id": "756c858b-c0ea-4c1f-9582-35061315aac7"
+    }, 
+    {
+        "status": "started", 
+        "job_id": "2f59c3fd-99fd-4fa6-ad63-bb1669a04024"
+    }, 
+    {
+        "status": "started", 
+        "job_id": "d732b132-7d38-46f8-82cf-be85adbbdc6d"
+    }, 
+    {
+        "status": "started", 
+        "job_id": "65f8eea1-1932-49c0-8510-bcb328f253d7"
+    }
+]
+```
+
+#### Get the result from the queue
+```
+http://192.168.59.103/v1/jobs/dafda728-dfbe-43bb-b385-3f324a7151e5
+```
+
+__Result:__
+```
+"Hello John!"
+```
 
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
