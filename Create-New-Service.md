@@ -49,8 +49,62 @@ The most important line is:
 job = q.enqueue_call(func=self.calculate, args=(graph, {}), result_ttl=RESULT_TIME_TO_LIVE)
 ```
 
+This line of code actually submits your job to the queue.
+ 
+* ___func___ - Actual function to be submitted to the task queue
+* ___args___ - parameters passed to the function
+* ___result_ttl___ - Time-to-live.  If you set this number to __n__, result will be saved for __n__ seconds. 
+
+In general,　__implementing new service means simply add new Class extending restful.Resource and submit new job to the queue__.
+
+Minimum 
 
 
+__hello_world.py__
+```python
+from flask.ext import restful
+from jobs import q, job_list
+import time
+
+
+class HelloService(restful.Resource):
+    """
+    Toy example to learn how to implement yo
+    """
+
+    def post(self):
+        # Send the time-consuming job to workers
+        name = 'John'
+        job = q.enqueue_call(func=self.greet, args=(name,), result_ttl=6000)
+        job_list.append(job.get_id())
+
+        result = {
+            'job_id': job.get_id(),
+            'status': job.get_status()
+        }
+
+        return result, 202
+
+    # Essentially, implementing new service means adding function like this.
+    def greet(self, name):
+        """
+        Returns greeting message after 20 seconds.
+
+        :param name: Name of the person
+        :return: Greeting message
+        """
+
+        # Sleep for 20 seconds to emulate long-running task
+        time.sleep(20)
+        return 'Hello ' + name + '!'
+```
+
+__service.py__
+```python
+api.add_resource(Version, '/v1/hello')
+```
+
+ 
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
 * [Flask-RESTful](https://flask-restful.readthedocs.org/)
