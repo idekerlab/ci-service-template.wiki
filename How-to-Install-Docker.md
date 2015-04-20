@@ -14,6 +14,7 @@ If you prefer video instructions, these are excellent resources to learn basics 
 There are good documents for each platform at Docker web site:
 
 * [Mac OS X](https://docs.docker.com/installation/mac/)
+    * If you really need GUI, you can use [this GUI client](https://kitematic.com/)
 * [Windows](https://docs.docker.com/installation/windows/)
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
