@@ -1,4 +1,5 @@
-# Installing Docker for Mac
+# Installing Docker on your Mac
+This is a step-by-step instruction how to install Docker on your Mac.
 
 ## Basic Setup
 1. [Download Installer](https://github.com/boot2docker/osx-installer/releases)
