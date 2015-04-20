@@ -2,21 +2,32 @@
 This wiki is a _cookbook_ for creating easy-to-deploy Cytoscape CI small services.  For now, this sample is written in Python, but __this does not mean CI services should be implemented in Python__.  In future, examples in other languages will be available. 
 
 ## Getting Started
-By following this document, you can deploy your own (micro) services using 
+By following this document, you can deploy your own (micro) services using modern tools including Docker and Flask.
 
-## Requirements
+### Requirements
 To implement Cytoscape CI services with this template, you need to learn some modern technologies:
 
 1. [Git](http://git-scm.com/) and GitHub
 1. [Docker](https://www.docker.com/)
 1. [Python](https://www.python.org/)
-1. [Flask](http://flask.pocoo.org/) and [Flask-RESTful](https://flask-restful.readthedocs.org/)
+1. [Flask](http://flask.pocoo.org/)
+1. [Flask-RESTful](https://flask-restful.readthedocs.org/)
 
-## Quick Start Guide
+### Quick Start Guide
 * [How to install Docker](How-to-Install-Docker)
 * [Clone and run template project](Run-Sample-Service)
 * [Create your own service](Create-New-Service)
 
+## Deployment
+(not ready yet)
+
+* Install docker machine
+
+* Testing on your workstation
+* Deploy to Amazon Web Service
+* Deploy to private clusters
+
+----
 
 ## Note
-This project is still pre-alpha and experimental.
+This project is still pre-alpha and experimental.  If you find any problems, please let me know (kono ucsd edu).
