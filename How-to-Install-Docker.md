@@ -5,7 +5,7 @@ All sample CI services are designed to run in Docker containers.  Installing doc
 
 If you prefer video instructions, these are excellent resources to learn basics of Docker:
 
-* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  _Highly recommended_
+* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  __Highly recommended!__
 * [DOCKER TUTORIAL 1 – INSTALLING DOCKER](https://blog.docker.com/2015/03/docker-tutorial-1-installing-docker/) 
 
 ## Installing Docker
