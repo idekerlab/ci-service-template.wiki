@@ -1,8 +1,12 @@
 ## Introduction
-All sample CI services are designed to run in Docker containers.  This is a list of links to good documentations for Docker.
+All sample CI services are designed to run in Docker containers.  Installing docker is straightforward, and Docker official website has really good documents.  I strongly recommend read its introduction:
 
-## Docker Documentation
 * [Introduction to Docker](https://docs.docker.com/)
+
+If you prefer video instructions, these are excellent resources to learn basics of Docker:
+
+* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  _Highly recommended_
+* [DOCKER TUTORIAL 1 – INSTALLING DOCKER](https://blog.docker.com/2015/03/docker-tutorial-1-installing-docker/) 
 
 ### Install Docker
 ![](http://cl.ly/aFm4/small_h-trans.png)
@@ -14,7 +18,7 @@ There are good documents for each platform at Docker web site:
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
 #### Video
-* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  _Highly recommended_
+
 
 After you install Docker (and boot2docker if necessary), make sure you can run the sample container on your machine:
 
