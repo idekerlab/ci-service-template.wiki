@@ -186,3 +186,6 @@ This is a RESTful API and you can access it from virtually any clients.  For you
 
 * [Sample Notebook (Rendered on nbviewer)](http://nbviewer.ipython.org/github/idekerlab/ci-service-template/blob/master/sample-notebooks/task_caller.ipynb)
 * [nbviewer: A simple way to share Jupyter Notebooks](http://nbviewer.ipython.org/)
+
+----
+[Back to Home](Home)
