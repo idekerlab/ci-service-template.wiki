@@ -182,3 +182,6 @@ __Result:__
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
 * [Flask-RESTful](https://flask-restful.readthedocs.org/)
+
+----
+[Back to Home](Home)
