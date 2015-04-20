@@ -8,7 +8,7 @@ If you prefer video instructions, these are excellent resources to learn basics 
 * [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  _Highly recommended_
 * [DOCKER TUTORIAL 1 – INSTALLING DOCKER](https://blog.docker.com/2015/03/docker-tutorial-1-installing-docker/) 
 
-### Install Docker
+## Installing Docker
 ![](http://cl.ly/aFm4/small_h-trans.png)
 
 There are good documents for each platform at Docker web site:
