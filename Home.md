@@ -16,6 +16,8 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 ## Quick Start Guide
 * [How to install Docker](How-to-Install-Docker)
 * [Clone and run template project](Run-Sample-Service)
+
+## Develop Your Own Services
 * [Create your own service](Create-New-Service)
 
 ## Deployment
