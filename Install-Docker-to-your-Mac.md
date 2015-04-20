@@ -1,7 +1,7 @@
 # Installing Docker for Mac
 
 ## Basic Setup
-1. [Download Installer](https://github.com/boot2docker/osx-installer/releases/tag/v1.5.0)
+1. [Download Installer](https://github.com/boot2docker/osx-installer/releases)
 1. Double-click to install
 1. Open terminal
 1. Make sure ___boot2docker___ is available on your system:
