@@ -19,11 +19,7 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 * [Create your own service](Create-New-Service)
 
 ## Deployment
-* [Install docker machine]()
-
-* Testing on your workstation
-* Deploy to Amazon Web Service
-* Deploy to private clusters
+* [Deploy your service to production environment]()
 
 ----
 
