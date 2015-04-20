@@ -17,10 +17,7 @@ There are good documents for each platform at Docker web site:
 * [Windows](https://docs.docker.com/installation/windows/)
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
-#### Video
-
-
-After you install Docker (and boot2docker if necessary), make sure you can run the sample container on your machine:
+After you install Docker, make sure you can run the sample container on your machine:
 
 For Windows / Mac Users (Boot2docker)
 ```
@@ -34,6 +31,5 @@ sudo docker run -i -t ubuntu /bin/bash
 
 If you can run some shell commands, like _ls_, now you are ready to go!
 
-  
 ----
 [Back to Home](https://github.com/idekerlab/ci-reference-impl/wiki)
