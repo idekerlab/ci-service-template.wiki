@@ -34,4 +34,4 @@ sudo docker run -i -t ubuntu /bin/bash
 If you can run some shell commands, like _ls_, now you are ready to go!
 
 ----
-[Back to Home](wiki)
+[Back to Home](Home)
