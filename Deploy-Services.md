@@ -1,6 +1,11 @@
 # Deployment Options
 Once your services are ready, you have to deploy it to the production environment to make it accessible from real users.  There are several options to do this.
 
+# Install docker-machine
+[Docker Machine](https://docs.docker.com/machine/) is a new utility from Docker to easily create docker hosts to various environments including AWS, GCE, private servers, or even your laptops.  This product is still beta, but still useful to deploy your 
+
+* [Install Docker Machine](https://docs.docker.com/machine/#installation)  
+
 ## Bare-Metal Linux Box
 
 ## Virtual Machines
