@@ -12,3 +12,22 @@ Check installation:
 ~ ❯❯❯ docker-machine -v
 docker-machine version 0.2.0 (8b9eaf2)
 ```
+
+## Create Machine
+__Note: My machine has the following alias in rc file.  I recommend to do it for save typing...__
+
+```bash
+alias dm='docker-machine'
+```
+
+### Create local host with VirtualBox
+```bash
+~ ❯❯❯ dm create --driver virtualbox dev
+INFO[0000] Creating SSH key...
+INFO[0000] Creating VirtualBox VM...
+INFO[0005] Starting VirtualBox VM...
+INFO[0006] Waiting for VM to start...
+INFO[0048] "dev" has been created and is now the active machine.
+INFO[0048] To point your Docker client at it, run this in your shell: eval "$(docker-machine env dev)"
+```
+##
