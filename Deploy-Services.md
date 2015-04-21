@@ -17,7 +17,8 @@ To run Docker, you need a Linux box.  In this example, we will use Ubuntu machin
 
 ## Cloud Services
 ### Amazon EC2
-
+#### Caution: We assume you know basics of AWS.  If you don't know what you are doing, please don't try!
+ 
 #### EC2
 ```
 docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c INSTANCE_NAME
