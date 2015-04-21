@@ -44,9 +44,20 @@ git clone YOUR_REPO_LOCATION
 
 ## Cloud Services
 ### Amazon EC2
+
 #### Caution: We assume you know basics of AWS.  If you don't know what you are doing, please don't try!
  
 #### EC2
+You can easily create a new EC2 instance as a Docker host with [Docker Machine]().
+
+Here is how to do it:
+
+1. Make sure you have all required information to create a new container:
+
+* A user with full EC2 access
+    * __Access Key__ for the user
+    * __Secret Key__ for the user
+  
 ```
 docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c INSTANCE_NAME
 ```
