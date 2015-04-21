@@ -57,6 +57,11 @@ Here is how to do it:
 * A user with full EC2 access
     * __Access Key__ for the user
     * __Secret Key__ for the user
+* Region to create your Docker host
+* Zone of your new host
+* Name of the instance
+
+2. Execute the _create_ command to create a new host.  By default, micro instance with 16GB of disk space will be created.
   
 ```
 docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c INSTANCE_NAME
