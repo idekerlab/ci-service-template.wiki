@@ -1,0 +1,2 @@
+# Deploy to Ubuntu Box
+Since Docker Engine is a Linux application (or middleware), it is relatively easy if you can use bare-metal Linux box to deploy your services.  In this example, we are going to use only one physical machine to 
