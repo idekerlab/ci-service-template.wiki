@@ -30,4 +30,10 @@ INFO[0006] Waiting for VM to start...
 INFO[0048] "dev" has been created and is now the active machine.
 INFO[0048] To point your Docker client at it, run this in your shell: eval "$(docker-machine env dev)"
 ```
+
+```
+~ ❯❯❯ dm ls
+NAME   ACTIVE   DRIVER       STATE     URL                         SWARM
+dev    *        virtualbox   Running   tcp://192.168.99.100:2376
+```
 ##
