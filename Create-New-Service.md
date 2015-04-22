@@ -1,4 +1,4 @@
-# Create Your Own Service
+# Create Your Own Services
 
 ## Reading Actual Service Code
 First, let's read the actual code segment of the sample service.  All service code is in ___ci-service___ directory:
