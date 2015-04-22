@@ -42,4 +42,9 @@ dev    *        virtualbox   Running   tcp://192.168.99.100:2376
 Now you need to point to the correct host to use docker client:
 ```bash
 eval "$(docker-machine env dev)"
-``` 
+```
+
+Test docker command to make sure it is working:
+```
+docker ps -a
+```
