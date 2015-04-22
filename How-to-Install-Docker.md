@@ -34,10 +34,16 @@ sudo docker run -i -t ubuntu /bin/bash
 If you can run some shell commands, like _ls_, now you are ready to go!
 
 ## Basic Docker Commands
-Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those:
+Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
 
+### Official Documents
 * [First steps with Docker](http://docs.docker.com/articles/basics/)
 * [Official Docker Command Reference](https://docs.docker.com/reference/commandline/cli/)
+
+### Books
+* [Docker Cookbook](http://shop.oreilly.com/product/0636920036791.do)
+* [Using Docker](http://shop.oreilly.com/product/0636920035671.do)
+* [Docker in Action](http://www.manning.com/nickoloff/)
 
 ----
 [Back to Home](Home)
