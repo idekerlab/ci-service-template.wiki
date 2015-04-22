@@ -1,8 +1,10 @@
-# Deploy Sample Service
-Template code in this repository is designed to run in Docker containers.  This means you can run the service virtually anywhere: your laptop, private servers, or AWS.
+# Running Sample Services
+Template code in this repository is designed to run in Docker containers.  This means you can run the services virtually anywhere: your laptop, private servers, or commercial cloud services such as AWS.
+
+In this section, you will learn how to run sample services in the example code.
 
 ## Step 1: Fork and Clone Repository
-Since this is just a template, please fork this repository first to your own GitHub account.  Once you clone repository, the directory looks like the following:
+Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository, its directory structure looks like the following:
 
 ```bash
 ~/prog/ci/ci-service-template (master ✔) ᐅ tree
@@ -44,6 +46,7 @@ To run the service, you need the following software:
 * Docker-Compose
 
 ### Check Docker Installation
+
 #### For Windows/Mac users only
 Since Docker requires Linux OS, Docker distribution installs boot2docker virtual machine for Mac/Windows.  To start the VM, type the following command:
 
@@ -62,6 +65,8 @@ To connect the Docker client to the Docker daemon, please set:
     export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
     export DOCKER_TLS_VERIFY=1
 ```
+
+Make sure to add ___export___ statements to your .rc file.
 
 #### Test Docker Instance
 Now you need to test Docker is actually running or not.  If you are Linux user, add _sudo_ before the commands.
