@@ -36,6 +36,7 @@ If you can run some shell commands, like _ls_, now you are ready to go!
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those:
 
+* [First steps with Docker](http://docs.docker.com/articles/basics/)
 * [Official Docker Command Reference](https://docs.docker.com/reference/commandline/cli/)
 
 ----
