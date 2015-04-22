@@ -48,3 +48,6 @@ Test docker command to make sure it is working:
 ```
 docker ps -a
 ```
+
+## Run the Services with Development Environment
+
