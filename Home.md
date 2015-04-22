@@ -2,7 +2,16 @@
 
 ![](http://cl.ly/Xkwf/cytoscape-flat-logo-orange.png)
 
-This wiki is a _cookbook_ for creating easy-to-deploy Cytoscape CI small services.  For now, this sample is written in Python, but __this does not mean CI services should be implemented in Python__.  In future, examples in other languages will be available. 
+This wiki is a _cookbook_ for creating easy-to-deploy Cytoscape CI microservices.  For now, this sample is written in Python, but __this does not mean CI services should be implemented in Python__.  In future, examples in other languages will be available. 
+
+## Target Audience
+This tutorial is designed for:
+
+* Scientists
+    * With some programming experience
+    * Have small scripts or applications, but not published as services
+* Programmers
+    * Looking for simple way to deploy your application as a RESTful API
 
 ## Getting Started
 By following this document, you can deploy your own (micro) services using modern tools including Docker and Flask.
