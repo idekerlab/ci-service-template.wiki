@@ -1,4 +1,7 @@
 # Cytoscape Cyberinfrastructure Wiki
+
+![](http://cl.ly/Xkwf/cytoscape-flat-logo-orange.png)
+
 This wiki is a _cookbook_ for creating easy-to-deploy Cytoscape CI small services.  For now, this sample is written in Python, but __this does not mean CI services should be implemented in Python__.  In future, examples in other languages will be available. 
 
 ## Getting Started
