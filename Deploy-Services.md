@@ -37,6 +37,12 @@ Here is how to do it:
 docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c INSTANCE_NAME
 ```
 
+```
+~/prog/ci/ci-service-template (master ✔) ᐅ dm ls
+NAME       ACTIVE   DRIVER       STATE     URL                         SWARM
+dev                 virtualbox   Running   tcp://192.168.99.100:2376
+notebook   *        amazonec2    Running   tcp://54.148.xxx.xxx:2376
+```
 #### EC2 Container Service
 (TBD)
 
