@@ -31,9 +31,15 @@ INFO[0048] "dev" has been created and is now the active machine.
 INFO[0048] To point your Docker client at it, run this in your shell: eval "$(docker-machine env dev)"
 ```
 
+And check its status:
 ```
 ~ ❯❯❯ dm ls
 NAME   ACTIVE   DRIVER       STATE     URL                         SWARM
 dev    *        virtualbox   Running   tcp://192.168.99.100:2376
 ```
-##
+
+### Export Environment Variables
+Now you need to point to the correct host to use docker client:
+```bash
+eval "$(docker-machine env dev)"
+``` 
