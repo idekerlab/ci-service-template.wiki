@@ -7,15 +7,18 @@ Once your services are ready, you have to deploy it to the production environmen
 ### Install Docker Machine
 * [Install Docker Machine](https://docs.docker.com/machine/#installation)  
 
-## Bare-Metal Ubuntu Box
-
-
-## Virtual Machines
+# Platforms
+## Physical Linux Box 
+* [Bare-Metal Ubuntu Box]()
 
 ## Cloud Services
-### Amazon EC2
 
+### Amazon Web Service (AWS)
 #### Caution: We assume you know basics of AWS.  If you don't know what you are doing, please don't try!
+* [Deploy to EC2 with Docker Machine]()
+* [Deploy to ECS (TBD)]() 
+
+
  
 #### EC2
 You can easily create a new EC2 instance as a Docker host with [Docker Machine]().
