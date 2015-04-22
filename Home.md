@@ -25,9 +25,11 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 1. [Flask](http://flask.pocoo.org/)
 1. [Flask-RESTful](https://flask-restful.readthedocs.org/)
 
-## Quick Start Guide
-* [How to install Docker](How-to-Install-Docker)
-* [Clone and run template project](Run-Sample-Service)
+----
+
+## Building Development Environment 
+* [Installing Docker](How-to-Install-Docker)
+* [Running template service on Docker](Run-Sample-Service)
 
 ## Develop Your Own Services
 * [Create your own service](Create-New-Service)
