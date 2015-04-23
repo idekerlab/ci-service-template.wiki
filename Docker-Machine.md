@@ -60,3 +60,6 @@ docker-compose up
 ```
 
 to start your services.
+
+## Create EC2 instance from Machine
+(TBD)
