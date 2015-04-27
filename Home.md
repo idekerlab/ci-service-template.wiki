@@ -11,21 +11,24 @@ This tutorial is designed for:
     * With some programming experience
     * Have small scripts or applications, but not published as services
 * Programmers
-    * Looking for simple way to deploy your application as a RESTful API
+    * Looking for simple way to deploy their applications as RESTful API
 
 ## Getting Started
-By following this document, you can deploy your own (micro) services using modern tools including Docker and Flask.
+By following this document, you can deploy your own services using modern tools including Docker and Flask.
 
 ### Requirements
 To implement Cytoscape CI services with this template, you need to learn some modern technologies:
 
-1. [Git](http://git-scm.com/) and GitHub
+#### Source Code Management
+1. [Git](http://git-scm.com/)
+
+#### Deployment
 1. [Docker](https://www.docker.com/)
+
+#### Languages and Frameworks
 1. [Python](https://www.python.org/)
 1. [Flask](http://flask.pocoo.org/)
 1. [Flask-RESTful](https://flask-restful.readthedocs.org/)
-
-----
 
 ## Building Development Environment 
 * [Installing Docker](How-to-Install-Docker)
