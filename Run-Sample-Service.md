@@ -202,7 +202,7 @@ The service container is defined under __ci-service__ directory:
 
 And container is defined in __Dockerfile__:
 
-```docker
+```dockerfile
 FROM continuumio/miniconda
 
 RUN apt-get update && apt-get install -y \
@@ -220,7 +220,32 @@ EXPOSE 5000
 ENTRYPOINT ["/api/run.sh"]
 ```
 
+The important command is the last one: 
+```dockerfile
+ENTRYPOINT ["/api/run.sh"]
+```
 
+[ENTRYPOINT](https://docs.docker.com/reference/builder/#entrypoint) command executes the actual run script to start your services.
+
+Other important line is ```ADD . /api```.  This command copies all of the source code in the directory to the container.
+
+If you are interested in creating your own Dockerfile, you can read [Docker official reference](https://docs.docker.com/reference/builder/) for more details.
+
+__run.sh__
+```bash
+#!/bin/bash
+
+# Run worker threads: In this example, running 4 workers.
+rqworker --url redis://redis:6379/ &
+rqworker --url redis://redis:6379/ &
+rqworker --url redis://redis:6379/ &
+rqworker --url redis://redis:6379/ &
+
+# Run REST API server
+python service.py
+```
+
+This shell script creates four [workers](http://python-rq.org/docs/workers/) for the task queue.  __If you want to add more workers, you can call them in this script.__
 
 ## Step 4: Test the Service
 * From Web Browser
