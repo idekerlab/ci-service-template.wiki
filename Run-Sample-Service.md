@@ -168,7 +168,59 @@ service:
     - redis
   ports:
     - "80:5000"
-``` 
+```
+
+In this example, it simply runs two containers: one for [Redis](http://redis.io/), and one for CI service using Flask. Redis container is used for running task queue, and _ci-service_ container is the one running actual CI service.
+
+#### CI-service Container
+The service container is defined under __ci-service__ directory:
+
+```bash
+~/prog/ci/ci-service-template/ci-service (master ✔) ᐅ tree
+.
+├── Dockerfile
+├── api_v1
+│   ├── __init__.py
+│   ├── __init__.pyc
+│   ├── graph_analysis.py
+│   ├── graph_analysis.pyc
+│   ├── hello_world.py
+│   ├── hello_world.pyc
+│   ├── job.py
+│   ├── job.pyc
+│   ├── jobs.py
+│   ├── jobs.pyc
+│   ├── version.py
+│   └── version.pyc
+├── common
+│   └── __init__.py
+├── run.sh
+└── service.py
+
+2 directories, 16 files
+```
+
+And container is defined in __Dockerfile__:
+
+```docker
+FROM continuumio/miniconda
+
+RUN apt-get update && apt-get install -y \
+		g++ build-essential graphviz libgraphviz-dev pkg-config libxml2-dev
+RUN conda update conda
+RUN conda install scipy numpy networkx
+RUN pip install Flask flask-restful py2cytoscape pygraphviz python-igraph redis rq
+
+RUN mkdir /api
+WORKDIR /api
+ADD . /api
+
+EXPOSE 5000
+
+ENTRYPOINT ["/api/run.sh"]
+```
+
+
 
 ## Step 4: Test the Service
 * From Web Browser
