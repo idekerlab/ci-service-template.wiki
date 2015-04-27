@@ -69,7 +69,11 @@ To connect the Docker client to the Docker daemon, please set:
     export DOCKER_TLS_VERIFY=1
 ```
 
-Make sure to add ___export___ statements to your .rc file.
+Make sure to add ___export___ statements to your .rc file.  If not, add add three export statements to your rc file.  Or, you can run the following command to export them temporarily.
+
+```bash
+$(boot2docker shellinit)
+```
 
 #### Test Docker Instance
 Now you need to test Docker is actually running or not.  If you are Linux user, add _sudo_ before the commands.
@@ -87,8 +91,8 @@ OK, now you are ready to use Docker.
 Please follow [this](https://docs.docker.com/compose/install/) instruction to install Compose to your machine.  Then check the installation:
 
 ```bash
-~/prog/ci/ci-service-template (master ✔) ᐅ docker-compose --version
-docker-compose 1.1.0
+~  ᐅ docker-compose --version
+docker-compose 1.2.0
 ```
 
 ## Step 3: Run the Service
