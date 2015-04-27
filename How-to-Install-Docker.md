@@ -31,15 +31,16 @@ For Linux Users
 ```
 sudo docker run -i -t ubuntu /bin/bash
 ```
+If you can run some shell commands, like _ls_, now you are ready to go!
 
 ## FAQ
-* ___Q. When running docker commands, I've got cryptic error message:___
+* ___Q. When I run docker commands, Docker returns cryptic error message:___
 ```bash
 ~  ᐅ docker ps -a
 FATA[0000] Get http:///var/run/docker.sock/v1.18/containers/json?all=1: dial unix /var/run/docker.sock: no such file or directory. Are you trying to connect to a TLS-enabled daemon without TLS?
 ```
 
-* __A.__ You forgot to export environment variables for Docker.
+* __A. You forgot to export environment variables for Docker.__
 When you run ```boot2docker up``` command, you should get the following message:
 ```
 ~/prog/ci/ci-service-template (master ✔) ᐅ boot2docker up
@@ -56,7 +57,26 @@ To connect the Docker client to the Docker daemon, please set:
     export DOCKER_TLS_VERIFY=1
 ``` 
 
-If you can run some shell commands, like _ls_, now you are ready to go!
+This means you need to set some [environment variables](http://en.wikipedia.org/wiki/Environment_variable) to tell docker clinet which machine you will use as Docker host.  Type the following command to show those variables again:
+
+```bash
+~/prog/ci/ci-service-template (master ✔) ᐅ boot2docker shellinit
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/ca.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/cert.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
+    export DOCKER_HOST=tcp://192.168.59.103:2376
+    export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+    export DOCKER_TLS_VERIFY=1
+```
+
+You can export these by typing:
+
+```bash
+$(boot2docker shellinit)
+```
+
+Of course, this is valid only for the current terminal session.  To make this permanent, you need to add export statements to your rc file (.bashrc, .zshrc, etc.  This depends on your system).  If you don't know what .rc files are, now is a great time to learn. 
+
 
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
