@@ -90,7 +90,7 @@ Once you can use your machine as a Docker container host, you need to learn some
 * [Using Docker](http://shop.oreilly.com/product/0636920035671.do)
 * [Docker in Action](http://www.manning.com/nickoloff/)
 
-## Useful Docker Commands
+## Useful Docker Idioms
 
 ##### Check status of all containers
 ```
