@@ -227,7 +227,13 @@ ENTRYPOINT ["/api/run.sh"]
 
 [ENTRYPOINT](https://docs.docker.com/reference/builder/#entrypoint) command executes the actual run script to start your services.
 
-Other important line is ```ADD . /api```.  This command copies all of the source code in the directory to the container.
+Other important line is:
+
+```dockerfile
+ADD . /api
+```
+
+This command copies all of the source code in the directory to the container.  This is why you can run your own application in the Docker container.
 
 If you are interested in creating your own Dockerfile, you can read [Docker official reference](https://docs.docker.com/reference/builder/) for more details.
 
