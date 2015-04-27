@@ -13,13 +13,14 @@ If you prefer video instructions, these are excellent resources to learn basics 
 
 There are good documents for each platform at Docker web site:
 
-* [Mac OS X](https://docs.docker.com/installation/mac/)
-    * If you really need GUI, you can use [this GUI client](https://kitematic.com/)
-    * [Step-by-Step instruction for Mac users](Install-Docker-on-your-Mac)
+* Mac OS X
+    * [Step-by-Step instruction](Install-Docker-on-your-Mac)
+    * [Official Document by Docker](https://docs.docker.com/installation/mac/)
+        * If you really need GUI, you can use [this GUI client](https://kitematic.com/)
 * [Windows](https://docs.docker.com/installation/windows/)
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
-After you install Docker, make sure you can run the sample container on your machine:
+Once Docker is installed, make sure you can run the sample container on your machine:
 
 For Windows / Mac Users (Boot2docker)
 ```
@@ -30,6 +31,30 @@ For Linux Users
 ```
 sudo docker run -i -t ubuntu /bin/bash
 ```
+
+## FAQ
+* ___Q. When running docker commands, I've got cryptic error message:___
+```bash
+~  ᐅ docker ps -a
+FATA[0000] Get http:///var/run/docker.sock/v1.18/containers/json?all=1: dial unix /var/run/docker.sock: no such file or directory. Are you trying to connect to a TLS-enabled daemon without TLS?
+```
+
+* __A.__ You forgot to export environment variables for Docker.
+When you run ```boot2docker up``` command, you should get the following message:
+```
+~/prog/ci/ci-service-template (master ✔) ᐅ boot2docker up
+Waiting for VM and Docker daemon to start...
+.........................oooooooooooooo
+Started.
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/ca.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/cert.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
+
+To connect the Docker client to the Docker daemon, please set:
+    export DOCKER_HOST=tcp://192.168.59.103:2376
+    export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+    export DOCKER_TLS_VERIFY=1
+``` 
 
 If you can run some shell commands, like _ls_, now you are ready to go!
 
