@@ -20,15 +20,15 @@ By following this document, you can deploy your own services using modern tools 
 To implement Cytoscape CI services with this template, you need to learn some modern technologies:
 
 #### Source Code Management
-1. [Git](http://git-scm.com/)
+* [Git](http://git-scm.com/)
 
 #### Deployment
-1. [Docker](https://www.docker.com/)
+* [Docker](https://www.docker.com/)
 
 #### Languages and Frameworks
-1. [Python](https://www.python.org/)
-1. [Flask](http://flask.pocoo.org/)
-1. [Flask-RESTful](https://flask-restful.readthedocs.org/)
+* [Python](https://www.python.org/)
+* [Flask](http://flask.pocoo.org/)
+* [Flask-RESTful](https://flask-restful.readthedocs.org/)
 
 ## Building Development Environment 
 * [Installing Docker](How-to-Install-Docker)
@@ -40,8 +40,6 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 ## Deployment
 * [Using Docker __Machine__ as your host machine manager](Docker-Machine)
 * [Deploy your service to production environment](Deploy-Services)
-
-----
 
 ## Note
 This project is still pre-alpha and experimental.  If you find any problems, please let me know (kono ucsd edu).
