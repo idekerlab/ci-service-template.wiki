@@ -3,6 +3,9 @@ Template code in this repository is designed to run in Docker containers.  This 
 
 In this section, you will learn how to run sample services in the example code.
 
+## Step 0: Install Software
+You need git to clone this repository.  Please install Git client of your choice.
+
 ## Step 1: Fork and Clone Repository
 Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository, its directory structure looks like the following:
 
