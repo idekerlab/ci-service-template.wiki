@@ -92,7 +92,17 @@ Once you can use your machine as a Docker container host, you need to learn some
 
 ## Useful Docker Commands
 
-* Force to remove ALL running containers
+##### Check status of all containers
+```
+docker ps -a
+```
+
+##### Stop all containers
+```
+docker stop $(docker ps -a -q)
+```
+
+##### Force to remove ALL running containers
 ```bash
 docker rm -f $(docker ps -a -q)
 ```
