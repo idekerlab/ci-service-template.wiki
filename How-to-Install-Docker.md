@@ -90,5 +90,11 @@ Once you can use your machine as a Docker container host, you need to learn some
 * [Using Docker](http://shop.oreilly.com/product/0636920035671.do)
 * [Docker in Action](http://www.manning.com/nickoloff/)
 
+## Useful Docker Commands
+
+* Force to remove ALL running containers
+```bash
+docker rm -f $(docker ps -a -q)
+```
 ----
 [Back to Home](Home)
