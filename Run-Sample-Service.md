@@ -153,6 +153,23 @@ service_1 |  * Restarting with stat
 
 Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
 
+### What's happening under the hood?
+```docker-compose up``` command builds and runs containers by executing instructions in __docker-compose.yml__ file.
+
+```yml
+redis:
+  image: redis
+  ports:
+    - "6379:6379"
+
+service:
+  build: ci-service
+  links:
+    - redis
+  ports:
+    - "80:5000"
+``` 
+
 ## Step 4: Test the Service
 * From Web Browser
     * Simply open this URL: http://192.168.59.103/v1
