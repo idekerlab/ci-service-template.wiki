@@ -107,5 +107,17 @@ And then open the address with your browser (http://54.148.xxx.xxx/v1) to make s
 docker-machine ip
 ```
 
+## Dispose the host on EC2 instance
 
+Check the list of EC2 instances:
+```
+aws ec2 describe-instances
+```
 
+Delete host:
+```
+dm stop MACHINE_NAME
+dm rm MACHINE_NAME
+```
+
+Make sure the instance is actually removed.
