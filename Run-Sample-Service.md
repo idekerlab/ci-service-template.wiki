@@ -7,7 +7,7 @@ In this section, you will learn how to run sample services in the example code.
 You need git to clone this repository.  Please install Git client of your choice.
 
 ## Step 1: Fork and Clone Repository
-Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository (e.g. with git clone https://github.com/cmzmasek/ci-service-template), its directory structure looks like the following:
+Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository (e.g. with "git clone https://github.com/myname/ci-service-template"), its directory structure looks like the following:
 
 ```bash
 ~/prog/ci/ci-service-template (master ✔) ᐅ tree
