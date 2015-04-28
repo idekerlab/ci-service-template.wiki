@@ -5,7 +5,7 @@ Once your services are ready, you have to deploy it to the production environmen
 [Docker Machine](https://docs.docker.com/machine/) is a new utility from Docker to easily create docker hosts to various environments including AWS, GCE, private servers, or even your laptops.  This product is in beta, but still useful to deploy your service outside of your development machine.
 
 ### Install Docker Machine
-* [Install Docker Machine](https://docs.docker.com/machine/#installation)  
+* [Using Docker __Machine__ as your host machine manager](Docker-Machine)
 
 # Platforms
 ## Physical Linux Box 
