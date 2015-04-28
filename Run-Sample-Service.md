@@ -153,7 +153,7 @@ service_1 |  * Restarting with stat
 
 Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
 
-Furthermore, please be aware that the first time this is run there might be an error message ("Hijack is incompatible with use of CloseNotifier" or something similar), but overall is still works. The second time it is run, this error message should not re-appear.
+Furthermore, please be aware that the first time this is run there might be an error message ("Hijack is incompatible with use of CloseNotifier" or something similar), but this is not expected to affect the service's functionality. The second time it is run, this error message should not re-appear.
 
 
 ### What's happening under the hood?
