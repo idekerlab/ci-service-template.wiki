@@ -1,4 +1,4 @@
-# Docker Machine
+## Using Docker Machine to Switch between Environments
 When you develop your own services, you need use at least two types of environments: development and production.  You can manually manage those, but you can use [Docker Machine] instead for seamless integration of development and production environments.
 
 * [Introduction to Docker Machine](https://docs.docker.com/machine/)
