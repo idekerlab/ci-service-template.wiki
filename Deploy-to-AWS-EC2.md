@@ -41,6 +41,7 @@ Make sure you have all required information to create a new container:
 * Region to create your Docker host
 * Zone of your new host
 * Name of the instance
+* __Security group setting with HTTP/S access from outside__
 
 #### Use AWS CLI to get required parameters
 AWS CLI is handy to check required parameters to create new docker hosts with Machine.
@@ -74,7 +75,7 @@ TAGS	Name	CI-VPC
 Execute the following ___create___ command to create a new host.  By default, micro instance with 16GB of disk space will be created.
   
 ```
-docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c MACHINE_NAME
+docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID -_amazonec2-security-group GROUP_ID --amazonec2-region us-west-2 --amazonec2-zone c MACHINE_NAME
 ```
 
 Full options for AWS Driver is available [here](http://docs.docker.com/machine/#amazon-web-services).  Now you need to tell Docker client where the new machine is.  Execute the following command to export new environment variables:
