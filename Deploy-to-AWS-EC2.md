@@ -101,5 +101,11 @@ There is no difference between local and remote.  To run services, simply type:
 docker-compose up -d
 ```
 
-And then open the address with your browser (http://54.148.xxx.xxx/v1) to make sure remote service is actually up and running.
+And then open the address with your browser (http://54.148.xxx.xxx/v1) to make sure remote service is actually up and running.  If you forget your machine's IP address, type the following command:
+
+```
+docker-machine ip
+```
+
+
 
