@@ -38,7 +38,6 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 * [Create your own service](Create-New-Service)
 
 ## Deployment
-* [Using Docker __Machine__ as your host machine manager](Docker-Machine)
 * [Deploy your service to production environment](Deploy-Services)
 
 ## Note
