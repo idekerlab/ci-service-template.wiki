@@ -7,15 +7,16 @@ Once your services are ready, you have to deploy it to the production environmen
 * [Using Docker __Machine__ as your host machine manager](Docker-Machine)
 
 # Platforms
-## Physical Linux Box 
-* [Bare-Metal Ubuntu Box]()
-
 ## Cloud Services
 
 ### Amazon Web Service (AWS)
 #### Caution: We assume you know basics of AWS.  If you don't know what you are doing, please don't try!
-* [Deploy to EC2 with Docker Machine]()
+* [Deploy to EC2 with Docker Machine](Deploy-to-AWS-EC2)
 * [Deploy to ECS (TBD)]() 
 
 ### [Google Compute Engine](https://cloud.google.com/compute/?hl=en)
+
+## Physical Linux Box 
+* [Bare-Metal Ubuntu Box]()
+
 
