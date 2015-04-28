@@ -17,8 +17,5 @@ Once your services are ready, you have to deploy it to the production environmen
 * [Deploy to EC2 with Docker Machine]()
 * [Deploy to ECS (TBD)]() 
 
-#### EC2 Container Service
-(TBD)
-
 ### [Google Compute Engine](https://cloud.google.com/compute/?hl=en)
 
