@@ -77,7 +77,7 @@ Execute the following ___create___ command to create a new host.  By default, mi
 docker-machine create --driver amazonec2 --amazonec2-access-key UPIR_KEY --amazonec2-secret-key YOUR_SECRET_KEY --amazonec2-vpc-id YOUR_VPC_ID --amazonec2-region us-west-2 --amazonec2-zone c MACHINE_NAME
 ```
 
-Full options for AWS Driver is available [here]().  Now you need to tell Docker client where the new machine is.  Execute the following command to export new environment variables:
+Full options for AWS Driver is available [here](http://docs.docker.com/machine/#amazon-web-services).  Now you need to tell Docker client where the new machine is.  Execute the following command to export new environment variables:
 
 ```bash
 eval "$(docker-machine env YOUR_AWS_MACHINE_NAME)"
@@ -94,4 +94,12 @@ dev                 virtualbox   Running   tcp://192.168.99.100:2376
 notebook   *        amazonec2    Running   tcp://54.148.xxx.xxx:2376
 ```
 
+## Run CI Services in the new host
+There is no difference between local and remote.  To run services, simply type:
+
+```
+docker-compose up -d
+```
+
+And then open the address with your browser (http://54.148.xxx.xxx/v1) to make sure remote service is actually up and running.
 
