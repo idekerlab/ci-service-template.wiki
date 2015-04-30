@@ -179,6 +179,18 @@ __Result:__
 "Hello John!"
 ```
 
+## Restart Services
+Once you update your code, you need to rebuild your container to apply those changes.  You can do it by:
+
+```
+docker-compose stop
+docker-compose build
+docker-compose up
+```
+
+This creates new container with your new code, and restart the services again.
+
+
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
 * [Flask-RESTful](https://flask-restful.readthedocs.org/)
