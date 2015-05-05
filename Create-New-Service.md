@@ -216,6 +216,45 @@ service_1 |  * Restarting with stat
 
 Note that this is for development only.  For deployment, you need to use the original Dockerfile to include all of your application source code in the system.
 
+
+#### Dockerfile for development
+
+```dockerfile
+FROM continuumio/miniconda
+
+RUN apt-get update && apt-get install -y \
+		g++ build-essential graphviz libgraphviz-dev pkg-config libxml2-dev
+RUN conda update conda
+RUN conda install scipy numpy networkx
+RUN pip install Flask flask-restful py2cytoscape pygraphviz python-igraph redis rq
+
+RUN mkdir /api
+WORKDIR /api
+#ADD . /api
+
+EXPOSE 5000
+
+ENTRYPOINT ["/api/run.sh"]
+```
+
+#### docker-compose.yml for development
+
+```yml
+redis:
+  image: redis
+  ports:
+    - "6379:6379"
+
+service:
+  build: ci-service
+  volumes:
+    - ci-service:/api
+  links:
+    - redis
+  ports:
+    - "80:5000"
+```
+
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
 * [Flask-RESTful](https://flask-restful.readthedocs.org/)
