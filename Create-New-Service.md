@@ -187,21 +187,25 @@ docker-compose stop
 docker-compose build
 docker-compose up
 ```
+This creates a new container with your new service code, and restart the services again.
 
 ## Optional: Modify Dockerfile for Development
 Tired of rebuilding containers?  You can avoid the _stop-build-up_ process by updating Docker settings.
 
 1. Open Dockerfile in ___ci-service___ directory
 1. Comment out the following line and save:
-```docker
+```dockerfile
 ADD . /api
 ```
 1. Open ___docker-compose.yml___ file in the top level directory
 1. Add the following command under the _service_ section:
+```yml
+  volumes:
+    - ci-service:/api
+```
 
 Note that this is for development only.  For deployment, you need to use the original Dockerfile to include all of your application source code in the system.
 
-This creates new container with your new code, and restart the services again.
 
 
 ## Further readings
