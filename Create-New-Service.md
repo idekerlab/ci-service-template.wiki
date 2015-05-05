@@ -194,26 +194,25 @@ Tired of rebuilding containers?  You can avoid the _stop-build-up_ process by up
 
 1. Open Dockerfile in ___ci-service___ directory
 1. Comment out the following line and save:
-```dockerfile
+  ```dockerfile
 ADD . /api
 ```
+
 1. Open ___docker-compose.yml___ file in the top level directory
 1. Add the following command under the _service_ section:
-```yml
+  ```yml
   volumes:
     - ci-service:/api
 ```
 1. Now rebuild and start the containers
 1. Edit your service code and save
 1. It automatically detects the change and restart the application:
-```bash
+  ```
 service_1 |  * Detected change in '/api/api_v1/graph_generator.py', reloading
 service_1 |  * Restarting with stat
 ```
 
 Note that this is for development only.  For deployment, you need to use the original Dockerfile to include all of your application source code in the system.
-
-
 
 ## Further readings
 * [RQ (Redis Queue)](http://python-rq.org/)
