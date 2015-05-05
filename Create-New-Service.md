@@ -203,6 +203,13 @@ ADD . /api
   volumes:
     - ci-service:/api
 ```
+1. Now rebuild and start the containers
+1. Edit your service code and save
+1. It automatically detects the change and restart the application:
+```bash
+service_1 |  * Detected change in '/api/api_v1/graph_generator.py', reloading
+service_1 |  * Restarting with stat
+```
 
 Note that this is for development only.  For deployment, you need to use the original Dockerfile to include all of your application source code in the system.
 
