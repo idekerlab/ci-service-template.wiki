@@ -204,6 +204,7 @@ ADD . /api
   volumes:
     - ci-service:/api
 ```
+
 1. Now rebuild and start the containers
 1. Edit your service code and save
 1. It automatically detects the change and restart the application:
