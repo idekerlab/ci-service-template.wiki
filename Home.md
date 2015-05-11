@@ -36,6 +36,7 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 
 ## Developing Your Own Services
 * [Create your own service](Create-New-Service)
+* [Testing and Debugging](Test-and-Debug-Services)
 
 ## Deployment
 * [Deploy your service to production environment](Deploy-Services)
