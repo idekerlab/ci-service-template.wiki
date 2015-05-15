@@ -70,11 +70,25 @@ This line of code actually submits your job to the queue.
 In general,　__implementing new service means simply add new Class extending restful.Resource and submit new job to the queue__.
 
 
-## Toy Example
+## Step 1: Develop a service 
+
+```bash
+~/p/c/c/c/a/services git:develop ❯❯❯ tree                                                                             ⬆
+.
+├── __init__.py
+├── graph_analysis_algorithms.py
+├── graph_factory.py
+└── hello.py
+
+0 directories, 4 files
+```
 Here is a toy example how to add new API as a python module:
 
-__hello_world.py__
+__hello.py__
 ```python
+
+
+
 from flask.ext import restful
 from jobs import q, job_list
 import time
