@@ -1,7 +1,7 @@
 # Create Your Own Services
 
-## Reading Actual Service Code
-First, let's read the actual code segment of the sample service.  All service code is in ___ci-service___ directory:
+## Reading Sample Service Code
+First, let's read some sample code segment of the service.  All service code is in ___ci-service___ directory:
 
 ```bash
 ~/p/c/c/ci-service git:develop ❯❯❯ tree                                                                               ⬆
@@ -33,7 +33,7 @@ First, let's read the actual code segment of the sample service.  All service co
 3 directories, 20 files
 ```
 
-This directory structure is a typical example of Flask-based RESTful API.  In this template, there is a python module implementing simple graph analysis algorithms, such as [PageRank](http://en.wikipedia.org/wiki/PageRank).  Here is the code to accept the __POST__ requests from clients:
+This directory structure is a typical example of Flask-based RESTful API application.  In this template, there are several sample services, and let's start with the simplest one:
 
 __resource_hello.py__
 ```python
@@ -54,7 +54,7 @@ class HelloResource(MemoryResultResource):
         return HelloService.say_hello(data)
 ```
 
-There are two types of template Resource: ___MemoryResultResource___ and ___FileResultResource___.  In this example, it uses ___MemoryResultResource___ which keep result in memory.  To implement your own service, you need to call it from __run_service__ method.  In this toy example, actual task is implemented in ___services/hello.py___:
+[Resource](https://flask-restful.readthedocs.org/en/0.3.2/api.html#flask.ext.restful.Resource) is the base class in Flask-Restful library.  To implement your own RESTful API with it, you need to write your own There are two types of template Resource: ___MemoryResultResource___ and ___FileResultResource___.  In this example, it uses ___MemoryResultResource___ which keep result in memory.  To implement your own service, you need to call it from __run_service__ method.  In this toy example, actual task is implemented in ___services/hello.py___:
 
 __hello.py__
 ```python
