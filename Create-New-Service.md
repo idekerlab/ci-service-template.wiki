@@ -1,3 +1,5 @@
+5/15/2015: Under construction.  Updating for 0.2.0...
+
 # Implement RESTful Services
 
 ## Reading Sample Service Code
