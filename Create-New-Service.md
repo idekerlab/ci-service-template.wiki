@@ -54,7 +54,7 @@ class HelloResource(MemoryResultResource):
         return HelloService.say_hello(data)
 ```
 
-There are two types of template Resource: ___MemoryResultResource___ and ___FileResultResource___.  In this example, it uses ___MemoryResultResource___ which keep result in memory.  To implement your own 
+There are two types of template Resource: ___MemoryResultResource___ and ___FileResultResource___.  In this example, it uses ___MemoryResultResource___ which keep result in memory.  To implement your own service, you need to call it from __run_service__ method.  In this toy example, actual task is implemented in ___services/hello.py___:
 
 __hello.py__
 ```python
@@ -84,40 +84,7 @@ class HelloService():
         return greet
 ```
 
-__graph_analysys.py__
-```python
-def post(self):
-    self.__parser.add_argument('elements', type=dict, help='Elements')
-    self.__parser.add_argument('data', type=dict, help='Network Attr')
-    graph = self.__parser.parse_args()
-
-    # Send the time-consuming job to workers
-    job = q.enqueue_call(func=self.calculate, args=(graph, {}), result_ttl=RESULT_TIME_TO_LIVE)
-    job_list.append(job.get_id())
-
-    result = {
-        'job_id': job.get_id(),
-        'status': job.get_status(),
-        'url': 'http://192.168.59.103/v1/jobs/' + job.get_id()
-    }
-
-    return result, 202
-```
-
-The most important line is:
-
-```python
-job = q.enqueue_call(func=self.calculate, args=(graph, {}), result_ttl=RESULT_TIME_TO_LIVE)
-```
-
-This line of code actually submits your job to the queue.
- 
-* ___func___ - Actual function to be submitted to the task queue
-* ___args___ - parameters passed to the function
-* ___result_ttl___ - Time-to-live.  If you set this number to __n__, result will be saved for __n__ seconds. 
-
-In general,　__implementing new service means simply add new Class extending restful.Resource and submit new job to the queue__.
-
+This is a simple Python function to perform some data processing for given input and returns the result as dictionary.  In general,　__implementing new service means simply add your own Python Class to do some data processing, and call it from run_service method__.
 
 ## Step 1: Develop a service 
 
