@@ -194,28 +194,33 @@ In this example, it simply runs two containers: one for [Redis](http://redis.io/
 The service container is defined under __ci-service__ directory:
 
 ```bash
-~/prog/ci/ci-service-template/ci-service (master ✔) ᐅ tree
+~/p/c/c/ci-service git:develop ❯❯❯ tree                                                                               ⬆
 .
 ├── Dockerfile
+├── __init__.py
 ├── api_v1
 │   ├── __init__.py
-│   ├── __init__.pyc
-│   ├── graph_analysis.py
-│   ├── graph_analysis.pyc
-│   ├── hello_world.py
-│   ├── hello_world.pyc
 │   ├── job.py
-│   ├── job.pyc
 │   ├── jobs.py
-│   ├── jobs.pyc
-│   ├── version.py
-│   └── version.pyc
-├── common
-│   └── __init__.py
+│   ├── resource_base.py
+│   ├── resource_example_on_memory.py
+│   ├── resource_hello.py
+│   ├── resource_return_as_file.py
+│   ├── resource_version.py
+│   ├── result.py
+│   ├── services
+│   │   ├── __init__.py
+│   │   ├── graph_analysis_algorithms.py
+│   │   ├── graph_factory.py
+│   │   └── hello.py
+│   └── utils
+│       ├── __init__.py
+│       ├── file_util.py
+│       └── job_util.py
 ├── run.sh
 └── service.py
 
-2 directories, 16 files
+3 directories, 20 files
 ```
 
 And container is defined in __Dockerfile__:
@@ -260,10 +265,14 @@ __run.sh__
 #!/bin/bash
 
 # Run worker threads: In this example, running 4 workers.
-rqworker --url redis://redis:6379/ &
-rqworker --url redis://redis:6379/ &
-rqworker --url redis://redis:6379/ &
-rqworker --url redis://redis:6379/ &
+num_workers=4
+
+for ((i=1; i<=$num_workers; i++)) {
+	rqworker --url redis://redis:6379/ &
+}
+
+# Create temp result file directory
+mkdir api_v1/utils/results
 
 # Run REST API server
 python service.py
