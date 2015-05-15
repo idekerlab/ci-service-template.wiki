@@ -10,27 +10,36 @@ You need git to clone this repository.  Please install Git client of your choice
 Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository (for example with `git clone https://github.com/myname/ci-service-template`), its directory structure looks like the following:
 
 ```bash
-~/prog/ci/ci-service-template (master ✔) ᐅ tree
+~/p/c/ci-service-template git:develop ❯❯❯ tree -L 2                                                                   ⬆
 .
 ├── LICENSE
 ├── README.md
 ├── ci-service
 │   ├── Dockerfile
+│   ├── __init__.py
 │   ├── api_v1
-│   │   ├── __init__.py
-│   │   ├── graph_analysis.py
-│   │   ├── job.py
-│   │   ├── jobs.py
-│   │   └── version.py
-│   ├── common
-│   │   └── __init__.py
 │   ├── run.sh
 │   └── service.py
 ├── docker-compose.yml
-└── sample-notebooks
-    └── task_caller.ipynb
+├── docs
+│   ├── Makefile
+│   ├── _build
+│   ├── _static
+│   ├── _templates
+│   ├── conf.py
+│   ├── index.rst
+│   ├── make.bat
+│   └── quickstart.rst
+├── sample-notebooks
+│   └── task_caller.ipynb
+└── tests
+    ├── __init__.py
+    ├── test_graph_analysis_algorithms.py
+    ├── test_graph_factory.py
+    ├── test_hello.py
+    └── test_resource_base.py
 
-4 directories, 13 files
+8 directories, 18 files
 ```
 
 ### ci-service
@@ -41,6 +50,12 @@ This directory contains sample service consumer code as IPython Notebooks.
 
 ### docker-compose.yml
 Setting file to run actual services.
+
+### tests
+Unit tests.
+
+### docs
+(TBD) Document directory for Sphinx.
 
 ## Step 2: Check Software Packages
 To run the service, you need the following software:
