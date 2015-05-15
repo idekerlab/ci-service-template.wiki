@@ -1,4 +1,4 @@
-# Create Your Own Services
+# Implement RESTful Services
 
 ## Reading Sample Service Code
 First, let's read some sample code segment of the service.  All service code is in ___ci-service___ directory:
@@ -86,7 +86,23 @@ class HelloService():
 
 This is a simple Python function to perform some data processing for given input and returns the result as dictionary.  In general,　__implementing new service means simply add your own Python Class to do some data processing, and call it from run_service method__.
 
-## Step 1: Develop a service 
+# Build Your Own Services
+
+## Step 1: Develop your service
+A __service__ in this text represents a simple function processing some input _x_ and returns result _y_:
+
+```
+f(x) = y
+```
+
+The simplest example is something like this: 
+
+```python
+def add_one(x):
+    return x + 1 
+```
+
+Parameters are passed as __data__ dictionary.
 
 ```bash
 ~/p/c/c/c/a/services git:develop ❯❯❯ tree                                                                             ⬆
