@@ -54,6 +54,35 @@ class HelloResource(MemoryResultResource):
         return HelloService.say_hello(data)
 ```
 
+There are two types of template Resource: ___MemoryResultResource___ and ___FileResultResource___.  In this example, it uses ___MemoryResultResource___ which keep result in memory.  To implement your own 
+
+__hello.py__
+```python
+import logging
+import time
+
+
+class HelloService():
+
+    @staticmethod
+    def say_hello(data):
+        """
+        Example service to return greet massage using
+        'name' text in the data object
+
+        :param data: data object contains name
+        :return: greet message as dict
+        """
+        logging.debug('Hello service start...')
+
+        # Sleep for 10 seconds to emulate long-running task
+        time.sleep(10)
+
+        greet = {
+            'message': 'Hello ' + data['name'] + '!'
+        }
+        return greet
+```
 
 __graph_analysys.py__
 ```python
