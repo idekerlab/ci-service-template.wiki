@@ -1,6 +1,6 @@
 5/15/2015: Under construction.  Updating for 0.2.0...
 
-# Implement RESTful Services
+# Implementing RESTful Services
 
 ## Reading Sample Service Code
 First, let's read some sample code segment of the service.  All service code is in ___ci-service___ directory:
