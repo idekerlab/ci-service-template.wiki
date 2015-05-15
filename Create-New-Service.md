@@ -4,21 +4,33 @@
 First, let's read the actual code segment of the sample service.  All service code is in ___ci-service___ directory:
 
 ```bash
-~/prog/ci/ci-service-template/ci-service (master ✔) ᐅ tree
+~/p/c/c/ci-service git:develop ❯❯❯ tree                                                                               ⬆
 .
 ├── Dockerfile
+├── __init__.py
 ├── api_v1
 │   ├── __init__.py
-│   ├── graph_analysis.py
 │   ├── job.py
 │   ├── jobs.py
-│   └── version.py
-├── common
-│   └── __init__.py
+│   ├── resource_base.py
+│   ├── resource_example_on_memory.py
+│   ├── resource_hello.py
+│   ├── resource_return_as_file.py
+│   ├── resource_version.py
+│   ├── result.py
+│   ├── services
+│   │   ├── __init__.py
+│   │   ├── graph_analysis_algorithms.py
+│   │   ├── graph_factory.py
+│   │   └── hello.py
+│   └── utils
+│       ├── __init__.py
+│       ├── file_util.py
+│       └── job_util.py
 ├── run.sh
 └── service.py
 
-2 directories, 9 files
+3 directories, 20 files
 ```
 
 This directory structure is a typical example of Flask-based RESTful API.  In this template, there is a python module implementing simple graph analysis algorithms, such as [PageRank](http://en.wikipedia.org/wiki/PageRank).  Here is the code to accept the __POST__ requests from clients:
