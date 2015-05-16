@@ -86,7 +86,7 @@ class HelloService():
         return greet
 ```
 
-This is a simple Python function to perform some data processing for given input and returns the result as dictionary.  In general,　__implementing new service means simply add your own Python Class to do some data processing, and call it from run_service method__.
+This is a simple Python function to perform some data processing for given input (well, this _hello_ example do nothing but wait 10 seconds, but you can add any function calls in it) and returns the result as dictionary.  In general,　__implementing new service means simply add your own Python Class to do some data processing, and call it from run_service method__.
 
 # Build Your Own Services
 
