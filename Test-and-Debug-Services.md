@@ -4,7 +4,7 @@ Testing is an essential part of your service development.  However, not many sci
 In this section, you will learn how to write tests for your services. 
 
 ## Writing test code
-For your convenience, there are several sample unite tests in the ___tests___ directory:
+For your convenience, there are several sample unit tests in the ___tests___ directory:
 
 ```
 ~/p/c/ci-service-template git:develop ❯❯❯ tree -L 2
@@ -19,16 +19,9 @@ For your convenience, there are several sample unite tests in the ___tests___ di
 │   └── service.py
 ├── docker-compose.yml
 ├── docs
-│   ├── Makefile
-│   ├── _build
-│   ├── _static
-│   ├── _templates
-│   ├── conf.py
-│   ├── index.rst
-│   ├── make.bat
-│   └── quickstart.rst
-├── sample-notebooks
-│   └── task_caller.ipynb
+.
+.
+.
 └── tests
     ├── __init__.py
     ├── test_graph_analysis_algorithms.py
@@ -39,7 +32,9 @@ For your convenience, there are several sample unite tests in the ___tests___ di
 8 directories, 18 files
 ```
 
+In general, you should write unit tests at least for your service code, like the ones under ___api_v1/services___.  Writing test cases is simple, because they are pure Python code and you do not have to worry about layers above.   
 
+This is a toy test example to test the _hello_ service, which takes _name_ as an input parameter, and return greet message as JSON.
 
 ```python
 import unittest
@@ -57,6 +52,9 @@ class TestBaseService(unittest.TestCase):
         self.assertIsNotNone(message)
         self.assertEqual(message, 'Hello John Doe!')
 ```
+
+In this example, the test class import the _hello_ service module, and call _say_hello__ function to get the result.  Then you need to compare actual output and expected value.  That's all.
+ 
 
 ## Debugging your services
 
