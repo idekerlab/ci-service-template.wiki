@@ -39,6 +39,8 @@ For your convenience, there are several sample unite tests in the ___tests___ di
 8 directories, 18 files
 ```
 
+
+
 ```python
 import unittest
 
@@ -57,3 +59,5 @@ class TestBaseService(unittest.TestCase):
 ```
 
 ## Debugging your services
+
+It is not recommended to test your service code running in the Docker container.  
