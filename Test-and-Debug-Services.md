@@ -53,7 +53,7 @@ class TestBaseService(unittest.TestCase):
         self.assertEqual(message, 'Hello John Doe!')
 ```
 
-In this example, the test class import the _hello_ service module, and call _say_hello__ function to get the result.  Then you need to compare actual output and expected value.  That's all.
+In this example, the test class import the _hello_ service module, and call _say_hello_ function to get the result.  Then you need to compare actual output and expected value.  That's all.
  
 
 ## Debugging your services
