@@ -120,16 +120,45 @@ def add_one(data):
 That's it.  This is a minimalistic example (simply add one to the number _X_) but you can do whatever you want to the the given parameters.  As long as the return value is JSON serializable, you can return any data.
 
 ## Step 2: Make it RESTful API
+Once your service code is ready and [tested](), you can deploy it as a RESTful API using Flask.  To save your time, there are two classes you can use to publish your result as RESTful API.
 
+* __MemoryResultResource__ - If you want to use on-memory database to store your result, you can use this option
+* __FileResultResource__ - If your result is too big for memory, you can use this for storing your result as temporary file.
 
-Once new service module is ready, you need to add the actual service URL in _service.py_:
+Here is a typical Resource code to publish your service using on-memory queue:
 
-__service.py__
+__add_one.py__
 ```python
-api.add_resource(HelloService, '/v1/hello')
+from resource_base import MemoryResultResource
+from services.add_one import add_one
+
+class AddOneResource(MemoryResultResource):
+
+    def parse_args(self):
+        self.parser.add_argument('x', type=int, required=True,
+                                 help='An integer X')
+
+    def run_service(self, data):
+        return add_one(data)
 ```
 
-Now you can call your service:
+The __parse_args()__ method is the function to extract parameters from POST operation.  In this example, you need to get an integer _x_ from POST request body.  For more information, please read [Flask-Restful documents](https://flask-restful.readthedocs.org/en/0.3.2/reqparse.html).
+
+And __run_service()__ is the function to call your service.  ___data___ object always contains all parsed parameters from the POST request.
+
+
+### Define URI
+Now you need to add your API to the the existing ones.  All service URIs are defined in ___service.py___ module.
+
+You can add your service by inserting this code segment:
+
+```python
+from apiv1.resource_add_one import AddOneResource
+
+api.add_resource(AddOneResource, '/addone')
+```
+
+This defines new resource 
 
 ```python
 import requests
