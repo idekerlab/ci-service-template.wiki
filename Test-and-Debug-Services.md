@@ -1,5 +1,5 @@
 # Testing and Debugging
-Testing is an essential part of your service development.  However, not many scientists write tests for their code.  Although writing tests for services takes some time, it saves a lot of your debugging time in the long run.
+Testing is an essential part of your service development.  However, not many scientists write tests for their code.  Although writing tests for your services takes some time, it saves a lot of your debugging time in the long run.
 
 In this section, you will learn how to write tests for your services. 
 
@@ -34,9 +34,9 @@ For your convenience, there are several sample unit tests in the ___tests___ dir
 6 directories, 15 files
 ```
 
-In general, you should write unit tests at least for your service code, like the ones under ___apiv1/services___.  Writing test cases is simple, because they are pure Python code and you do not have to worry about layers above.   
+__In general, you should write unit tests at least for your service code__, like the ones under ___apiv1/services___.  Writing test cases is simple, because your service code is pure Python classes and functions and you do not have to worry about layers above, such as RESTful API framework, task queues, etc.   
 
-This is a toy test example to test the _hello_ service, which takes _name_ as an input parameter, and return greet message as JSON.
+This is a toy example to test the _hello_ service, which takes _name_ as an input parameter, and return greet message as JSON.
 
 ```python
 import unittest
@@ -58,29 +58,34 @@ class TestBaseService(unittest.TestCase):
 In this example, the test class import the _hello_ service module, and call _say_hello_ function to get the result.  Then you need to compare actual output and expected value.  That's all.
  
 ## Running test code
-If you are using IDEs such as [PyCharm}(https://www.jetbrains.com/pycharm/), usually, they have built-in test runners to execute your unite tests.  If you need to run those tests locally (without Docker container), you can run them from your terminal by using [pytest](http://pytest.org/latest/) library.
+If you are using IDEs such as [PyCharm}(https://www.jetbrains.com/pycharm/), they have built-in test runners to execute your unite tests inside the IDE.  If you need to run those tests from command-line (without Docker container), you can run them from your terminal by using [pytest](http://pytest.org/latest/) library.
 
-### Install Test Tools
-From your terminal, install tools for testing:
+### Installing Test Tools
+First, you need to install test tools to your machine.  From your terminal, install tools for testing:
  
 ```
 pip install pep8 pytest pytest-pep8
 ```
 
-### Check your code style
-PEP8 is a Python coding standards and it is recommended to follow when you write Python code.
+### Checking your code style
+It is a good idea to follow standard coding style in Python to improve your code readability and maintainability.  [PEP8](https://www.python.org/dev/peps/pep-0008/) is a widely-used Python coding standards and we recommended to follow it when you write new services.
+
+You can use your IDE or command-line tools to check your coding style: 
 
 ```bash
 cd ciservice
 py.test -v --pep8
 ```
 
-This checks all of your service code and runs all tests in _tests_ directory.
+This command runs both style checker and unit tests.
+
+### Code Coverage
+### Continuous integration with Travis CI
+(TBD)
 
 ### Further Readings
 
 * [Testing Your Code](http://docs.python-guide.org/en/latest/writing/tests/)
 
 ## Debugging your services
-(TBD)
 It is not recommended to test your service code running in the Docker container.  
