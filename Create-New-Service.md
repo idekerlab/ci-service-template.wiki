@@ -178,11 +178,13 @@ res = requests.post(url_add, data=json.dumps(post_data), headers=HEADERS)
 print(res.content)
 ```
 
-__JSON example:__
+__Status JSON example:__
 ```json
 {
+    "job_id": "0d9040ba-43e5-4511-a7a9-a193398a2a65", 
+    "result_type": "memory", 
     "status": "queued", 
-    "job_id": "65f8eea1-1932-49c0-8510-bcb328f253d7"
+    "url": "queue/0d9040ba-43e5-4511-a7a9-a193398a2a65"
 }
 ```
 
