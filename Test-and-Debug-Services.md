@@ -19,9 +19,7 @@ For your convenience, there are several sample unit tests in the ___tests___ dir
 │   └── service.py
 ├── docker-compose.yml
 ├── docs
-.
-.
-.
+...
 └── tests
     ├── __init__.py
     ├── test_graph_analysis_algorithms.py
@@ -63,7 +61,14 @@ If you are using IDEs such as [PyCharm}(), usually, they have built-in test runn
 ```
 pip install pep8 pytest pytest-pep8
 ```
- 
+
+### Check your code style
+PEP8 is a Python coding standards and it is recommended to follow when you write Python code.
+
+```
+py.test -v --pep8
+```
+
 
 ## Debugging your services
 
