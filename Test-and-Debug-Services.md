@@ -77,6 +77,9 @@ py.test -v --pep8
 
 This checks all of your service code and runs all tests in _tests_ directory.
 
+### Further Readings
+
+* [Testing Your Code](http://docs.python-guide.org/en/latest/writing/tests/)
 
 ## Debugging your services
 (TBD)
