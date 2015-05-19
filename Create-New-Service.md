@@ -6,20 +6,22 @@
 First, let's read some sample code segment of the service.  All service code is in ___ci-service___ directory:
 
 ```bash
-~/p/c/c/ci-service git:develop ❯❯❯ tree                                                                               ⬆
+~/p/c/c/ciservice git:develop ❯❯❯ tree
 .
 ├── Dockerfile
 ├── __init__.py
-├── api_v1
+├── apiv1
 │   ├── __init__.py
-│   ├── job.py
-│   ├── jobs.py
+│   ├── queue
+│   │   ├── __init__.py
+│   │   ├── job.py
+│   │   ├── jobs.py
+│   │   └── result.py
 │   ├── resource_base.py
 │   ├── resource_example_on_memory.py
 │   ├── resource_hello.py
 │   ├── resource_return_as_file.py
 │   ├── resource_version.py
-│   ├── result.py
 │   ├── services
 │   │   ├── __init__.py
 │   │   ├── graph_analysis_algorithms.py
@@ -28,11 +30,19 @@ First, let's read some sample code segment of the service.  All service code is 
 │   └── utils
 │       ├── __init__.py
 │       ├── file_util.py
-│       └── job_util.py
+│       ├── job_util.py
+│       └── results
 ├── run.sh
-└── service.py
+├── service.py
+└── tests
+    ├── __init__.py
+    ├── __pycache__
+    ├── test_graph_analysis_algorithms.py
+    ├── test_graph_factory.py
+    ├── test_hello.py
+    └── test_resource_base.py
 
-3 directories, 20 files
+7 directories, 26 files
 ```
 
 This directory structure is a typical example of Flask-based RESTful API application.  In this template, there are several sample services, and let's start with the simplest one:
