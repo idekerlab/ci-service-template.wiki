@@ -1,5 +1,3 @@
-5/15/2015: Under construction.  Updating for 0.2.0...
-
 # Implementing RESTful Services
 
 ## Reading Sample Service Code
@@ -158,8 +156,12 @@ from apiv1.resource_add_one import AddOneResource
 api.add_resource(AddOneResource, '/addone')
 ```
 
-This defines new resource 
+This defines new resource URI.  Make sure there is no conflict.
 
+## Step 3: Call your service from sample client
+
+Now you can try your service.  Run the container.
+ 
 ```python
 import requests
 import json
