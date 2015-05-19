@@ -170,11 +170,12 @@ import json
 BASE = 'http://192.168.59.103/v1/'
 HEADERS = {'Content-Type': 'application/json'}
 
-url_addone = BASE + 'addone'
-input_data = { 'x' : 7 }
-
-res = requests.post(url_addone, data=input_data, headers=HEADERS)
-print(json.dumps(res.json(), indent=4))
+url_add = BASE + 'addone'
+post_data = {
+    'x' : 7
+}
+res = requests.post(url_add, data=json.dumps(post_data), headers=HEADERS)
+print(res.content)
 ```
 
 __JSON example:__
