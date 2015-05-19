@@ -58,7 +58,7 @@ class TestBaseService(unittest.TestCase):
 In this example, the test class import the _hello_ service module, and call _say_hello_ function to get the result.  Then you need to compare actual output and expected value.  That's all.
  
 ## Running test code
-If you are using IDEs such as [PyCharm}(https://www.jetbrains.com/pycharm/), they have built-in test runners to execute your unite tests inside the IDE.  If you need to run those tests from command-line (without Docker container), you can run them from your terminal by using [pytest](http://pytest.org/latest/) library.
+If you are using IDEs such as [PyCharm](https://www.jetbrains.com/pycharm/), they have built-in test runners to execute your unite tests inside the IDE.  If you need to run those tests from command-line (without Docker container), you can run them from your terminal by using [pytest](http://pytest.org/latest/) library.
 
 ### Installing Test Tools
 First, you need to install test tools to your machine.  From your terminal, install tools for testing:
