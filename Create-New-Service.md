@@ -100,75 +100,27 @@ This is a simple Python function to perform some data processing for given input
 
 # Build Your Own Services
 
-## Step 1: Develop your service
-A __service__ in this text represents a simple function processing some input _x_ and returns result _y_:
+## Step 1: Develop your service module
+The definition of a __service__ in this text is a simple function processing some input _x_ and returns result _y_:
 
 ```
 f(x) = y
 ```
 
-The simplest example is something like this: 
+The simplest service module is something like this: 
 
+__add_one.py__
 ```python
-def add_one(x):
+def add_one(data):
+    # Extract value from data dictionary
+    x = data['x']
     return x + 1 
 ```
 
-Parameters are passed as __data__ dictionary.
+That's it.  This is a minimalistic example (simply add one to the number _X_) but you can do whatever you want to the the given parameters.  As long as the return value is JSON serializable, you can return any data.
 
-```bash
-~/p/c/c/c/a/services git:develop ❯❯❯ tree                                                                             ⬆
-.
-├── __init__.py
-├── graph_analysis_algorithms.py
-├── graph_factory.py
-└── hello.py
+## Step 2: Make it RESTful API
 
-0 directories, 4 files
-```
-Here is a toy example how to add new API as a python module:
-
-__hello.py__
-```python
-
-
-
-from flask.ext import restful
-from jobs import q, job_list
-import time
-
-
-class HelloService(restful.Resource):
-    """
-    Toy example to learn how to implement yo
-    """
-
-    def post(self):
-        # Send the time-consuming job to workers
-        name = 'John'
-        job = q.enqueue_call(func=self.greet, args=(name,), result_ttl=6000)
-        job_list.append(job.get_id())
-
-        result = {
-            'job_id': job.get_id(),
-            'status': job.get_status()
-        }
-
-        return result, 202
-
-    # Essentially, implementing new service means adding function like this.
-    def greet(self, name):
-        """
-        Returns greeting message after 20 seconds.
-
-        :param name: Name of the person
-        :return: Greeting message
-        """
-
-        # Sleep for 20 seconds to emulate long-running task
-        time.sleep(20)
-        return 'Hello ' + name + '!'
-```
 
 Once new service module is ready, you need to add the actual service URL in _service.py_:
 
