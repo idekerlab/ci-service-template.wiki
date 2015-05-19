@@ -188,14 +188,13 @@ __Status JSON example:__
 }
 ```
 
-and you can check job queue status with the following code:
+and you can check the result from the job queue API:
 
-```python
-url_jobs =  BASE + 'jobs'
-print(url_jobs)
-
-res = requests.get(url_jobs)
-print(json.dumps(res.json(), indent=4))
+__/v1/jobs/0d9040ba-43e5-4511-a7a9-a193398a2a65/result__
+```json
+{
+my_result: 8
+}
 ```
 
 __Return value:__
