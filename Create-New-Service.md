@@ -105,20 +105,20 @@ The definition of a __service__ in this text is a simple function processing som
 f(x) = y
 ```
 
-The simplest service module is something like this: 
+__In short, for given _x_, your service can do whatever you want and return the result _y_.__  That is the only requirement.  The simplest service module is something like this: 
 
 __add_one.py__
 ```python
 def add_one(data):
     # Extract value from data dictionary
     x = data['x']
-    return x + 1 
+    return {'my_result': x + 1} 
 ```
 
-That's it.  This is a minimalistic example (simply add one to the number _X_) but you can do whatever you want to the the given parameters.  As long as the return value is JSON serializable, you can return any data.
+That's it.  As long as the return value is JSON serializable, you can return any data.  In general it is recommended to return your result as [Python dictionary](https://docs.python.org/2/tutorial/datastructures.html#dictionaries) object, then Flask automatically convert it into JSON.
 
-## Step 2: Make it RESTful API
-Once your service code is ready and [tested](), you can deploy it as a RESTful API using Flask.  To save your time, there are two classes you can use to publish your result as RESTful API.
+## Step 2: Make it a RESTful Resource
+Once your service code is ready and is [tested](Test-and-Debug-Services), you can deploy it as a RESTful API using Flask.  To save your time, there are two classes you can use to publish your result as RESTful API.
 
 * __MemoryResultResource__ - If you want to use on-memory database to store your result, you can use this option
 * __FileResultResource__ - If your result is too big for memory, you can use this for storing your result as temporary file.
@@ -145,10 +145,10 @@ The __parse_args()__ method is the function to extract parameters from POST oper
 And __run_service()__ is the function to call your service.  ___data___ object always contains all parsed parameters from the POST request.
 
 
-### Define URI
-Now you need to add your API to the the existing ones.  All service URIs are defined in ___service.py___ module.
+## Step 3: Define Resource URI
+Now you need to specify the URI for your service.  All service URIs are defined in ___service.py___ module.
 
-You can add your service by inserting this code segment:
+You can add your service by inserting the following code segment:
 
 ```python
 from apiv1.resource_add_one import AddOneResource
@@ -156,21 +156,24 @@ from apiv1.resource_add_one import AddOneResource
 api.add_resource(AddOneResource, '/addone')
 ```
 
-This defines new resource URI.  Make sure there is no conflict.
+Where _AddOneResource_ is your service resource class and _/addone_ is the URI.  Make sure there is no conflict with other URIs.
 
-## Step 3: Call your service from sample client
+## Step 4: Call your service from sample client
 
-Now you can try your service.  Run the container.
+Now you can try your service.  Run the container and call it from simple client code.  There is a sample IPython Notebook in _sample-notebooks_ directory.
  
 ```python
 import requests
 import json
 
+# This is your container's IP address
 BASE = 'http://192.168.59.103/v1/'
 HEADERS = {'Content-Type': 'application/json'}
 
-url_hello = BASE + 'hello'
-res = requests.post(url_hello, data=None, headers=HEADERS)
+url_addone = BASE + 'addone'
+input_data = { 'x' : 7 }
+
+res = requests.post(url_addone, data=input_data, headers=HEADERS)
 print(json.dumps(res.json(), indent=4))
 ```
 
