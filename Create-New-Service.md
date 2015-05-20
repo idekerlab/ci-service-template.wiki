@@ -193,48 +193,8 @@ and you can check the result from the job queue API:
 __/v1/jobs/0d9040ba-43e5-4511-a7a9-a193398a2a65/result__
 ```json
 {
-my_result: 8
+    my_result: 8
 }
-```
-
-__Return value:__
-```json
-[
-    {
-        "status": "finished", 
-        "job_id": "dafda728-dfbe-43bb-b385-3f324a7151e5"
-    }, 
-    {
-        "status": "finished", 
-        "job_id": "c042d2fe-6821-4e4f-931b-4c36e021713a"
-    }, 
-    {
-        "status": "finished", 
-        "job_id": "756c858b-c0ea-4c1f-9582-35061315aac7"
-    }, 
-    {
-        "status": "started", 
-        "job_id": "2f59c3fd-99fd-4fa6-ad63-bb1669a04024"
-    }, 
-    {
-        "status": "started", 
-        "job_id": "d732b132-7d38-46f8-82cf-be85adbbdc6d"
-    }, 
-    {
-        "status": "started", 
-        "job_id": "65f8eea1-1932-49c0-8510-bcb328f253d7"
-    }
-]
-```
-
-#### Get the result from the queue
-```
-http://192.168.59.103/v1/jobs/dafda728-dfbe-43bb-b385-3f324a7151e5
-```
-
-__Result:__
-```
-"Hello John!"
 ```
 
 ## Restart Services
