@@ -158,6 +158,50 @@ api.add_resource(AddOneResource, '/addone')
 
 Where _AddOneResource_ is your service resource class and _/addone_ is the URI.  Make sure there is no conflict with other URIs.
 
+Now your project directory should look like this:
+
+```bash
+~/p/c/c/ciservice git:develop ❯❯❯ tree                                                                                                   ✱ ◼
+.
+├── Dockerfile
+├── __init__.py
+├── apiv1
+│   ├── __init__.py
+│   ├── queue
+│   │   ├── __init__.py
+│   │   ├── job.py
+│   │   ├── jobs.py
+│   │   └── result.py
+│   ├── resource_add_one.py
+│   ├── resource_base.py
+│   ├── resource_example_on_memory.py
+│   ├── resource_hello.py
+│   ├── resource_return_as_file.py
+│   ├── resource_version.py
+│   ├── services
+│   │   ├── __init__.py
+│   │   ├── add_one.py
+│   │   ├── graph_analysis_algorithms.py
+│   │   ├── graph_factory.py
+│   │   └── hello.py
+│   └── utils
+│       ├── __init__.py
+│       ├── file_util.py
+│       ├── job_util.py
+│       └── results
+├── run.sh
+├── service.py
+└── tests
+    ├── __init__.py
+    ├── __pycache__
+    ├── test_graph_analysis_algorithms.py
+    ├── test_graph_factory.py
+    ├── test_hello.py
+    └── test_resource_base.py
+
+7 directories, 28 files
+```
+
 ## Step 4: Call your service from sample client
 
 Now you can try your service.  Run the container and call it from simple client code.  There is a sample IPython Notebook in _sample-notebooks_ directory.
