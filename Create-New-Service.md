@@ -241,6 +241,15 @@ __/v1/jobs/0d9040ba-43e5-4511-a7a9-a193398a2a65/result__
 }
 ```
 
+## Summary of Service Development
+In summary, service development can be done in 3 steps:
+
+1. Implement a Python module in _services_ directory
+1. Call it from _Resource_ class 
+1. Add URI to _service.py_ module
+
+The most important part is Step 1.  It is the core of your service and you should test it throughly.
+
 ----
 
 ## Restart Services
