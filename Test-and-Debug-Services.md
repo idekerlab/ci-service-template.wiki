@@ -60,8 +60,15 @@ In this example, the test class import the _hello_ service module, and call _say
 ## Running test code
 If you are using IDEs such as [PyCharm](https://www.jetbrains.com/pycharm/), they have built-in test runners to execute your unite tests inside the IDE.  If you need to run those tests from command-line (without Docker container), you can run them from your terminal by using [pytest](http://pytest.org/latest/) library.
 
+## Dependencies
+If you test your code on your development machine, not in the Docker container, you need to build environment with all required dependencies.  It depends how you install libraries, but I recommend to use [Conda](http://conda.io/) for managing your local development environment.
+
+For your convenience, here is the list of minimal dependencies to run sample test cases:
+
+* [Conda setting file for local Python environment](https://github.com/idekerlab/ci-service-template/blob/develop/conda_environment.yml)
+ 
 ### Installing Test Tools
-First, you need to install test tools to your machine.  From your terminal, install tools for testing:
+If you do NOT use Conda, you need to install test tools and dependencies to your machine manually.  From your terminal, install tools for testing:
  
 ```
 pip install pep8 pytest pytest-pep8
