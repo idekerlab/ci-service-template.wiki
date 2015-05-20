@@ -112,7 +112,7 @@ __add_one.py__
 def add_one(data):
     # Extract value from data dictionary
     x = data['x']
-    return {'my_result': x + 1} 
+    return {"my_result": x + 1} 
 ```
 
 That's it.  As long as the return value is JSON serializable, you can return any data.  In general it is recommended to return your result as [Python dictionary](https://docs.python.org/2/tutorial/datastructures.html#dictionaries) object, then Flask automatically convert it into JSON.
@@ -193,9 +193,11 @@ and you can check the result from the job queue API:
 __/v1/jobs/0d9040ba-43e5-4511-a7a9-a193398a2a65/result__
 ```json
 {
-    my_result: 8
+    "my_result": 8
 }
 ```
+
+----
 
 ## Restart Services
 Once you update your code, you need to rebuild your container to apply those changes.  You can do it by:
