@@ -35,10 +35,15 @@ These are optional, but we strongly recommend to use these tools for service dev
 1. Open new terminal
 1. Go into the example notebook directory
 1. Run Jupyter Notebook server: ```jupyter notebook```
+1. Try ___Heat_Diffusion_Example.ipynb___
 
-If the sample services works fine, you can create your own service
+If the sample notebook runs fine, now you are ready to write your own services.
 
 ## Writing new service
+
+### Directory Structure
+```bash
+```
 
 ### Python
 
