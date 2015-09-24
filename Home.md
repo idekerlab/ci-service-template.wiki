@@ -2,8 +2,12 @@
 
 ![](http://cl.ly/Xkwf/cytoscape-flat-logo-orange.png)
 
-## News
-9/24/2015: This site is under major updates.  
+----
+
+## IMPORTANT NOTICE
+__9/24/2015: This site is under major updates.  Please wait until I finish the updated instruction.__  
+
+----
 
 This wiki is a _cookbook_ for creating easy-to-deploy Cytoscape CI microservices.  For now, sample code is written in Python, but __this does not mean CI services should be implemented in Python__.  In future, examples in other languages will be available. 
 
