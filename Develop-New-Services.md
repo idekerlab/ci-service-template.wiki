@@ -43,6 +43,54 @@ If the sample notebook runs fine, now you are ready to write your own services.
 
 ### Directory Structure
 ```bash
+~/p/c/ci-service-template git:master ❯❯❯ tree -L 2
+.
+├── LICENSE
+├── README.md
+├── __init__.py
+├── aws-create.sh
+├── ciservice
+│   ├── Dockerfile
+│   ├── __init__.py
+│   ├── __init__.pyc
+│   ├── apiv1
+│   ├── run.sh
+│   ├── service.py
+│   └── tests
+├── collector
+│   ├── Dockerfile
+│   ├── jobs
+│   ├── run.sh
+│   └── zmqrouter
+├── conda_environment.yml
+├── docker-compose.yml
+├── docs
+│   ├── Makefile
+│   ├── _build
+│   ├── _static
+│   ├── _templates
+│   ├── conf.py
+│   ├── index.rst
+│   ├── make.bat
+│   └── quickstart.rst
+├── file-server
+│   ├── Dockerfile
+│   ├── data
+│   ├── package.json
+│   ├── run.sh
+│   └── server.js
+├── sample-notebooks
+│   ├── Heat_Diffusion_Example.ipynb
+│   ├── Humannet_util.ipynb
+│   ├── sender.ipynb
+│   ├── server.ipynb
+│   └── task_caller.ipynb
+└── workers
+    ├── R
+    ├── __init__.py
+    ├── python
+    ├── python2
+    └── pyworker
 ```
 
 ### Python
