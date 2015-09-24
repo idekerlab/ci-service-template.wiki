@@ -14,6 +14,7 @@ git checkout develop
 docker-compose build
 docker-compose up -d
 ```
+Note: the docker-compose build action can take as much as 20 minutes to complete.
 
 1. Run Jupyter Notebook server to run samples
     ```
