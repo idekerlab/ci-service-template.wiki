@@ -3,8 +3,9 @@ This document is an introduction for CI service developers using this template.
 
 ## Setup
 
-### Required Software
+### Requirements
 
+* GitHub account
 * Editor or IDE
 * Terminal
 
@@ -21,3 +22,25 @@ These are optional, but we strongly recommend to use these tools for service dev
 
 * Python 2.7/3.4+
 * [Jupyter Notebook](https://jupyter.org/)
+
+
+## Try Sample Services
+1. __Fork this repository__
+  Since this is a template, you need to fork and edit this code in your own repository.
+
+1. __Clone your forked repository into your local disk__
+1. Go into the directory
+1. Run ```docker-compose build```
+1. Run ```docker-compose up```
+1. Open new terminal
+1. Go into the example notebook directory
+1. Run Jupyter Notebook server: ```jupyter notebook```
+
+If the sample services works fine, you can create your own service
+
+## Writing new service
+
+### Python
+
+ 
+
