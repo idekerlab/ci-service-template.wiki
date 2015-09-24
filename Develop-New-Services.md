@@ -93,7 +93,12 @@ If the sample notebook runs fine, now you are ready to write your own services.
     └── pyworker
 ```
 
-### Python
+### Workers
+___Workers___ directory is a collection of sample services.  You can add your new services here. 
+
+#### Python
+* Extend base worker class
+
 
  
 
