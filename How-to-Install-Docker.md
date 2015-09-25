@@ -37,6 +37,20 @@ If you can run some shell commands, like _ls_, now you are ready to go!
 
 ## Troubleshooting
 
+### For VirtualBox Users
+#### Out of Memory Problem
+If you run memory-hungry applications, the Docker host needs more memory to run your application.  If you are using VirtualBox, you can edit it from VirtualBox's GUI.  Before editing machine setting, don't forget to stop the existing VM first. 
+
+```
+docker-machine stop default
+```
+
+#### Diskspace
+If you need to use a lot of disk space in the containers, you may need to increase the default disk space for the VM by passing 
+
+You can provide machine settings as parameters for __docker-machine create__ command.  Please read official document:
+
+* https://docs.docker.com/machine/drivers/virtualbox/
 
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
