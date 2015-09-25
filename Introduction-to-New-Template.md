@@ -25,11 +25,7 @@ jupyter notebook
 1. Open notebook __Heat_Diffusion_Example__
   - Make sure you have IP address of the Docker host and replace the __IP__ variable
 
-
 ## Full Documentation
 
 1. Background
-1. 
-
-## Full REST API Document
-(TBD)
+1. [Developing Services]()
