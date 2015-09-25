@@ -1,6 +1,10 @@
 ## Introduction
 This document is an introduction for CI service developers using this template.
 
+## Overview (TBD)
+
+![](http://cl.ly/image/1y051S0k0428/ci_overview.png)
+
 ## Setup
 
 ### Requirements
