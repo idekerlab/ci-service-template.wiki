@@ -11,15 +11,12 @@ If you prefer video instructions, these are excellent resources to learn basics 
 ## Installing Docker
 ![](http://cl.ly/aFm4/small_h-trans.png)
 
-----
-
+### Docker Toolbox
 Docker officially released ___Docker Toolbox___, a collection of useful Docker-related tools in a single package.  We strongly recommend to use it to set up your system.
 
 * [Docker Toolbox](https://www.docker.com/toolbox)
 
-----
-
-There are good documents for each platform at Docker web site:
+There is a step-by-step instruction for each platform at Docker web site:
 
 * [Mac OS X](https://docs.docker.com/installation/mac/)
 * [Windows](https://docs.docker.com/installation/windows/)
@@ -27,7 +24,7 @@ There are good documents for each platform at Docker web site:
 
 Once Docker is installed, make sure you can run the sample container on your machine:
 
-For Windows / Mac Users (Boot2docker)
+For Windows/Mac Users
 ```
 docker run -i -t ubuntu /bin/bash
 ```
@@ -37,6 +34,9 @@ For Linux Users
 sudo docker run -i -t ubuntu /bin/bash
 ```
 If you can run some shell commands, like _ls_, now you are ready to go!
+
+## Troubleshooting
+
 
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
