@@ -36,6 +36,9 @@ sudo docker run -i -t ubuntu /bin/bash
 If you can run some shell commands, like _ls_, now you are ready to go!
 
 ## Troubleshooting
+As of September 2015, Docker is still a bleeding edge technology, and is evolving pretty quickly.  We recommend to visit Docker Toolbox page frequently and update your system if necessary.
+
+* [Docker Toolbox](https://www.docker.com/toolbox)
 
 ### For VirtualBox Users
 
