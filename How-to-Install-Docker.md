@@ -62,7 +62,7 @@ You can provide machine settings as parameters for __docker-machine create__ com
 
 * https://docs.docker.com/machine/drivers/virtualbox/
 
-### Start From Scratch
+### Starting from Scratch...
 In some cases you may get unclear error messages from Docker and some of them may not be reproducible.  In that case, you can start from clean slate by running these commands:
 
 #### 1. Delete all running containers
@@ -78,6 +78,18 @@ If you want to remove all cached Docker images, and download/build everything fr
 ```
 docker rmi -f $(d images -a -q)
 ```
+
+#### 3. Delete The Docker Host
+If you need to use new VM, you can remove current one with this command:
+
+```
+docker-machine rm default
+```
+
+Then you can create new VM with ___create___ command.
+
+In general, once you finish #2 and #3, you can start from a clean environment.
+
 
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
