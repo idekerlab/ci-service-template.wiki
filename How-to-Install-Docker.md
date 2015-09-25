@@ -55,10 +55,26 @@ Set disk space to 40GB:
 docker-machine create -d virtualbox --virtualbox-disk-size 40000 default
 ```
 
-
 You can provide machine settings as parameters for __docker-machine create__ command.  Please read official document:
 
 * https://docs.docker.com/machine/drivers/virtualbox/
+
+### Start From Scratch
+In some cases you may get unclear error messages from Docker and some of them may not be reproducible.  In that case, you can start from clean slate by running these commands:
+
+#### 1. Delete all running containers
+This commands remove all containers from current host:
+
+```
+docker rm -f $(docker ps -a -q)
+```
+
+#### 2. Delete all local images
+If you want to remove all cached Docker images, and download/build everything from scratch, you can remove all local images:
+
+```
+docker rmi -f $(d images -a -q)
+```
 
 ## Basic Docker Commands
 Once you can use your machine as a Docker container host, you need to learn some basic commands, such as start/stop/remove containers, check system status. etc.  There are tons of great documents and books for learning Docker basic commands, and here is a list of those.
