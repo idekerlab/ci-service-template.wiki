@@ -5,6 +5,8 @@ This document is an introduction for CI service developers using this template.
 
 ![](http://cl.ly/image/1y051S0k0428/ci_overview.png)
 
+([Full size image](http://cl.ly/image/1y051S0k0428/ci_overview.png))
+
 ## Setup
 
 ### Requirements
