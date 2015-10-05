@@ -102,7 +102,7 @@ This is a simple Python function to perform some data processing for given input
 The definition of a __service__ in this text is a simple function processing some input _x_ and returns result _y_:
 
 ```
-f(x) = y
+y = f(x)
 ```
 
 __In short, for given _x_, your service can do whatever you want and return the result _y_.__  That is the only requirement.  The simplest service module is something like this: 
