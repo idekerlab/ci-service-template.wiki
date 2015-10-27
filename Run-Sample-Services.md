@@ -62,54 +62,42 @@ Since this template is hosted in our public repository, please fork this it firs
 17 directories, 29 files
 ```
 
-### ci-service
-This is the directory including actual RESTful service code.  To deploy your own service, you need to add your code here.
+### What's Inside?
+#### ciservice
+This is the directory for actual RESTful service code.  In general, you don't have to modify code in this directory.
 
-### sample-notebook
-This directory contains sample service consumer code as IPython Notebooks.
+#### sample-notebook
+This directory contains sample service consumer code as IPython/Jupyter Notebooks.
 
-### docker-compose.yml
-Setting file to run actual services.
+#### docker-compose.yml
+Backend service setting file to run actual services.
 
-### tests
-Unit tests.
+#### docs
+(TBD)
 
-### docs
-(TBD) Document directory for Sphinx.
+#### workers
+__This is the directory you need to work on to deploy new services.__
 
 ## Step 2: Check Software Packages
-To run the service, you need the following software:
+To run the backend services, you need the following software:
 
 * Docker
+* Docker Machine
 * Docker-Compose
 
+All of these can be installed by using [Docker Toolbox](https://www.docker.com/docker-toolbox).
+
 ### Check Docker Installation
-
-#### For Windows/Mac users only
-Since Docker requires Linux OS, Docker distribution installs boot2docker virtual machine for Mac/Windows.  To start the VM, type the following command:
-
 ```bash
-~/prog/ci/ci-service-template (master ✔) ᐅ boot2docker init
-~/prog/ci/ci-service-template (master ✔) ᐅ boot2docker up
-Waiting for VM and Docker daemon to start...
-.....................ooooooooooooooooo
-Started.
-Writing /Users/kono/.boot2docker/certs/boot2docker-vm/ca.pem
-Writing /Users/kono/.boot2docker/certs/boot2docker-vm/cert.pem
-Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
+❯❯❯ docker -v
+Docker version 1.8.3, build f4bf5c7
 
-To connect the Docker client to the Docker daemon, please set:
-    export DOCKER_HOST=tcp://192.168.59.104:2376
-    export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
-    export DOCKER_TLS_VERIFY=1
+❯❯❯ docker-compose -v
+docker-compose version: 1.4.2
+
+❯❯❯ docker-machine -v
+docker-machine version 0.4.1 (e2c88d6)
 ```
-
-Make sure to add ___export___ statements to your .rc file.  If not, add add three export statements to your rc file.  Or, you can run the following command to export them temporarily.
-
-```bash
-$(boot2docker shellinit)
-```
-
 #### Test Docker Instance
 Now you need to test Docker is actually running or not.  If you are Linux user, add _sudo_ before the commands.
 
