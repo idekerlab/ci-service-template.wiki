@@ -7,19 +7,28 @@ In this section, you will learn how to run sample services in the example code.
 You need git to clone this repository.  Please install Git client of your choice.
 
 ## Step 1: Fork and Clone Repository
-Since this template is hosted in my repository, please fork this it first to your own GitHub account.  Once you clone the repository (for example with `git clone https://github.com/myname/ci-service-template`), its directory structure looks like the following:
+Since this template is hosted in our public repository, please fork this it first to your own GitHub account.  Once you clone the repository (for example with `git clone https://github.com/myname/ci-service-template`), make sure you are on __master__ branch.  Its directory structure looks like the following:
 
 ```bash
-~/p/c/ci-service-template git:develop ❯❯❯ tree -L 2                                                                   ⬆
+❯❯❯ tree -L 2
 .
 ├── LICENSE
 ├── README.md
-├── ci-service
+├── aws-create.sh
+├── ciservice
 │   ├── Dockerfile
 │   ├── __init__.py
-│   ├── api_v1
+│   ├── __init__.pyc
+│   ├── apiv1
 │   ├── run.sh
-│   └── service.py
+│   ├── service.py
+│   └── tests
+├── collector
+│   ├── Dockerfile
+│   ├── jobs
+│   ├── run.sh
+│   └── zmqrouter
+├── conda_environment.yml
 ├── docker-compose.yml
 ├── docs
 │   ├── Makefile
@@ -30,16 +39,27 @@ Since this template is hosted in my repository, please fork this it first to you
 │   ├── index.rst
 │   ├── make.bat
 │   └── quickstart.rst
+├── file-server
+│   ├── Dockerfile
+│   ├── data
+│   ├── package.json
+│   ├── run.sh
+│   └── server.js
 ├── sample-notebooks
+│   ├── Heat_Diffusion_Example.ipynb
+│   ├── Hello_worker_sample.ipynb
+│   ├── Humannet_util.ipynb
+│   ├── Simple_worker.ipynb
+│   ├── java_worker_1.ipynb
+│   ├── sender.ipynb
+│   ├── server.ipynb
 │   └── task_caller.ipynb
-└── tests
-    ├── __init__.py
-    ├── test_graph_analysis_algorithms.py
-    ├── test_graph_factory.py
-    ├── test_hello.py
-    └── test_resource_base.py
+└── workers
+    ├── java-worker
+    ├── python-worker
+    └── r-worker
 
-8 directories, 18 files
+17 directories, 29 files
 ```
 
 ### ci-service
