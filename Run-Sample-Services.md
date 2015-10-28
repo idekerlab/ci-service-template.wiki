@@ -125,6 +125,8 @@ OK, now you are ready to use Docker.
 ## Step 3: Run the Services
 Once your machine is ready, running the actual service is easy.  You can simply type the following commands:
 
+__Build the containers__
+
 ```bash
 ❯❯❯ docker-compose build
 redis uses an image, skipping
@@ -143,10 +145,61 @@ Step 8 : ENTRYPOINT /workers/run.sh
 Successfully built 970992a4ed72
 ```
 
-Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
+__Run the services__
 
-Furthermore, please be aware that the first time this is run there might be an error message ("Hijack is incompatible with use of CloseNotifier" or something similar), but this is not expected to affect the service's functionality. The second time it is run, this error message should not re-appear.
+```bash
+❯❯❯ docker-compose up
+Starting ciservicetemplate_redis_1...
+Starting ciservicetemplate_kernelserver_1...
+Starting ciservicetemplate_dataserver_1...
+Starting ciservicetemplate_resultserver_1...
+Starting ciservicetemplate_collector_1...
+Starting ciservicetemplate_service_1...
+Starting ciservicetemplate_heatdiff_1...
+Starting ciservicetemplate_java_1...
+Starting ciservicetemplate_hello_1...
+Attaching to ciservicetemplate_redis_1, ciservicetemplate_kernelserver_1, ciservicetemplate_dataserver_1, ciservicetemplate_resultserver_1, ciservicetemplate_collector_1, ciservicetemplate_service_1, ciservicetemplate_heatdiff_1, ciservicetemplate_java_1, ciservicetemplate_hello_1
+redis_1        | 1:C 27 Oct 23:23:23.401 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+redis_1        |                 _._
+redis_1        |            _.-``__ ''-._
+redis_1        |       _.-``    `.  `_.  ''-._           Redis 3.0.5 (00000000/0) 64 bit
+redis_1        |   .-`` .-```.  ```\/    _.,_ ''-._
+redis_1        |  (    '      ,       .-`  | `,    )     Running in standalone mode
+redis_1        |  |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+redis_1        |  |    `-._   `._    /     _.-'    |     PID: 1
+redis_1        |   `-._    `-._  `-./  _.-'    _.-'
+redis_1        |  |`-._`-._    `-.__.-'    _.-'_.-'|
+redis_1        |  |    `-._`-._        _.-'_.-'    |           http://redis.io
+redis_1        |   `-._    `-._`-.__.-'_.-'    _.-'
+redis_1        |  |`-._`-._    `-.__.-'    _.-'_.-'|
+redis_1        |  |    `-._`-._        _.-'_.-'    |
+redis_1        |   `-._    `-._`-.__.-'_.-'    _.-'
+redis_1        |       `-._    `-.__.-'    _.-'
+redis_1        |           `-._        _.-'
+redis_1        |               `-.__.-'
+redis_1        |
+.
+.
+.
+```
 
+Note that this commands downloads tons of files over the network and takes long time when you run it for the first time.  __Make sure you have stable internet connection when you run this command__.
+
+## Step 4: Using the services
+The template contains several sample services written in Python and Java (more language support coming soon).
+
+### Sample Workflow in Jupyter Notebook
+Sample workflow code is stored in __sample-notebooks__ directory.  Change your working directory and run jupyter (ipython) notebook.
+
+Open ___Hello_worker_sample___ notebook to test-drive sample services.
+
+## Step 5: Writing your own services
+
+## Step 6: Writing new language support
+
+
+----
+## The following section is obsolete and need to be updated
 
 ### What's happening under the hood?
 ```docker-compose up``` command builds and runs containers by executing instructions in __docker-compose.yml__ file.
