@@ -98,6 +98,20 @@ docker-compose version: 1.4.2
 ❯❯❯ docker-machine -v
 docker-machine version 0.4.1 (e2c88d6)
 ```
+
+#### Run a machine for Docker
+If you use Linux as your workstation, you can skip this section.  To run Docker, you need to prepare at least one Linux machine for running Docker.  You can do it by using Docker.
+
+##### Local VM
+Please follow this instruction to run a new VM:
+
+* [Get started with Docker Machine and a local VM](https://docs.docker.com/machine/get-started/)
+
+##### Amazon Web Service
+If you are familier with AWS, you can use AWS as deployment target.  The file __aws-create.sh__ is my personal shell script to create a new AWS instance for Docker.  You can modify it for your AWS account. 
+
+* [Docker Machine driver for AWS](https://docs.docker.com/machine/drivers/aws/)
+
 #### Test Docker Instance
 Now you need to test Docker is actually running or not.  If you are Linux user, add _sudo_ before the commands.
 
@@ -108,70 +122,25 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 
 OK, now you are ready to use Docker.
 
-### Install Docker-Compose
-[Docker Compose](https://docs.docker.com/compose/) (formerly called _fig_) is a tool to setup an application running on multiple containers.  For example, this sample service uses [Redis]() database to manage task queue.  To run the service, you need to run both Redis and your own service server (RESTful API Server implemented with Flask).  With Docker Compose, you can define a multi-container application in a single file.
-
-Please follow [this](https://docs.docker.com/compose/install/) instruction to install Compose to your machine.  Then check the installation:
+## Step 3: Run the Services
+Once your machine is ready, running the actual service is easy.  You can simply type the following commands:
 
 ```bash
-~  ᐅ docker-compose --version
-docker-compose 1.2.0
-```
-
-## Step 3: Run the Service
-Once your machine is ready, running the actual service is easy.  Simply type the following command:
-
-```bash
-~/prog/ci/ci-service-template (master ✔) ᐅ docker-compose up
-Creating ciservicetemplate_redis_1...
-Pulling image redis:latest...
-511136ea3c5a: Pull complete
-4f903438061c: Pull complete
-1265e16d0c28: Pull complete
-33b9d52d008c: Pull complete
-
-...
-
-Successfully built a66d20d3f3a2
-Attaching to ciservicetemplate_redis_1, ciservicetemplate_service_1
-redis_1   | 1:C 10 Apr 21:27:37.018 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
-redis_1   |                 _._
-redis_1   |            _.-``__ ''-._
-redis_1   |       _.-``    `.  `_.  ''-._           Redis 3.0.0 (00000000/0) 64 bit
-redis_1   |   .-`` .-```.  ```\/    _.,_ ''-._
-redis_1   |  (    '      ,       .-`  | `,    )     Running in standalone mode
-redis_1   |  |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
-redis_1   |  |    `-._   `._    /     _.-'    |     PID: 1
-redis_1   |   `-._    `-._  `-./  _.-'    _.-'
-redis_1   |  |`-._`-._    `-.__.-'    _.-'_.-'|
-redis_1   |  |    `-._`-._        _.-'_.-'    |           http://redis.io
-redis_1   |   `-._    `-._`-.__.-'_.-'    _.-'
-redis_1   |  |`-._`-._    `-.__.-'    _.-'_.-'|
-redis_1   |  |    `-._`-._        _.-'_.-'    |
-redis_1   |   `-._    `-._`-.__.-'_.-'    _.-'
-redis_1   |       `-._    `-.__.-'    _.-'
-redis_1   |           `-._        _.-'
-redis_1   |               `-.__.-'
-redis_1   |
-redis_1   | 1:M 10 Apr 21:27:37.019 # Server started, Redis version 3.0.0
-redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
-redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING you have Transparent Huge Pages (THP) support enabled in your kernel. This will create latency and memory usage issues with Redis. To fix this issue run the command 'echo never > /sys/kernel/mm/transparent_hugepage/enabled' as root, and add it to your /etc/rc.local in order to retain the setting after a reboot. Redis must be restarted after THP is disabled.
-redis_1   | 1:M 10 Apr 21:27:37.019 # WARNING: The TCP backlog setting of 511 cannot be enforced because /proc/sys/net/core/somaxconn is set to the lower value of 128.
-redis_1   | 1:M 10 Apr 21:27:37.019 * The server is now ready to accept connections on port 6379
-service_1 | 21:34:18 RQ worker started, version 0.5.1
-service_1 | 21:34:18 RQ worker started, version 0.5.1
-service_1 | 21:34:18 RQ worker started, version 0.5.1
-service_1 | 21:34:18 RQ worker started, version 0.5.1
-service_1 | 21:34:18
-service_1 | 21:34:18
-service_1 | 21:34:18
-service_1 | 21:34:18 *** Listening on default...
-service_1 | 21:34:18 *** Listening on default...
-service_1 | 21:34:18 *** Listening on default...
-service_1 | 21:34:18
-service_1 | 21:34:18 *** Listening on default...
-service_1 |  * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
-service_1 |  * Restarting with stat
+❯❯❯ docker-compose build
+redis uses an image, skipping
+Building kernelserver...
+Step 0 : FROM node:latest
+ ---> 2251df231555
+Step 1 : MAINTAINER Keiichiro Ono <kono@ucsd.edu>
+ ---> Using cache
+ ---> 2f576a2d516a
+.
+.
+.
+Step 8 : ENTRYPOINT /workers/run.sh
+ ---> Using cache
+ ---> 970992a4ed72
+Successfully built 970992a4ed72
 ```
 
 Note that this commands downloads tons of files over the network and takes long time.  __Make sure you have stable internet connection when you run this command__.
