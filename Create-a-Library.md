@@ -30,16 +30,39 @@ __Your function or tool should work like this, i.e., it should take a simple inp
       16      76     536 README.md
 ```
 
+* Input - Text file location (file name)
+* Output - Line, word, and byte counts
+
+Your service code should work like this.  Let's see some examples in more realistic, language specific ones.
 
 
 ## Tips for Specific Programming Languages
+Again, you can use ___any___ programming language of your choice, but there are some differences between Java/Python and others:
 
+* If you use Java or Python, you have two choices; you can write your code as a library to be embedded into CI worker template, __OR__ write as a stand-alone command line tool
+* If you use other languages, you need to write your code as an independent command line tool 
+
+(As of Nov. 2015.  More language templates will be available later) 
+
+At this point, you don't have to worry about this.  All you have to do is write your service code as a reusable library.
 
 ### Python 
+The standard way to write Python tool is package your functions into a PyPI installable packages.
+
+#### Example: Heat Diffusion Tool
+
+
+
+
+### Java
+(TBD)
+
+### All Others
 
 
 
 ## Summary
+* __DO NOT touch CI template code yet__
 * You can write your tool or library in any programming languages
 * The code should be completely independent from this CI template
 * Writing your service as a UNIX command line tool is a good idea
