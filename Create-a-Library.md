@@ -85,8 +85,9 @@ kernel = generator.create_kernel(network_file)
 kernel_util.write_kernel(kernel, 'human_net.kernel.symbol.txt')
 ```
 
-Please write your Python service code as a standard PyPI package.  Then it can be used in many situations.  Calling it from CI template is just one use case among all possible use cases of your library.
+As you can see, this library works as an independent tool to compute a kernel from given network file in SIF and there is absolutely no relationship between this and CI.  This is what you need to do as the first step to create CI service.
 
+Please write your Python service code as a standard PyPI package.  Then it can be used in many situations.  Calling it from CI template is just one use case among all possible use cases of your library.
 
 ### Java
 (TBD)
@@ -101,7 +102,15 @@ Python and other programming languages has functions to call external applicatio
 
 CI template uses this mechanism to call existing applications to  
 
-The point is, __if you implement your service as a UNIX command-line tool, it call be called from the template.__  For example, if you want to use ___wc___ command discussed above, 
+The point is, __if you implement your service as a UNIX command-line tool, it call be called from the template.__  For example, if you want to use ___wc___ command discussed above, you can write a shell script to call it:
+
+```line_count.sh``` - Script to display number of lines for the given text file
+
+```bash
+#!/usr/bin/env bash
+
+wc -l $1 | awk '{print $1}'
+```
 
 More details will be discussed later. 
 
