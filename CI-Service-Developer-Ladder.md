@@ -17,7 +17,7 @@ Please read the following section to learn how to start.
 * [Define your service](Define-your-Service) __&larr; Start from here__
 
 
-### Other Documents
+### Other Documents (OUTDATED.  Need to be updated)
 #### Developing Your Own Services
 * [Create your own service](Create-New-Service)
 * [Testing and Debugging](Test-and-Debug-Services)
