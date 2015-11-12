@@ -47,28 +47,44 @@ Again, you can use ___any___ programming language of your choice, but there are 
 At this point, you don't have to worry about this.  All you have to do is write your service code as a reusable library.
 
 ### Python 
-The standard way to write Python tool is packing your functions as a PyPI-installable package.  Once you publish it to [PyPI repository](https://pypi.python.org/pypi), all Python users can install your tool with one command.
+The standard way to write Python tool is packing your functions as a PyPI-installable package.  Once you publish it to [PyPI repository](https://pypi.python.org/pypi), all Python users can install your tool with one command.  Unfortunately, many Python coders simply write ad-hoc scripts and leave them in their repos.  Please stop doing it and follow the great standards!
 
-__If you write your service code in Python, you should deploy your package to PyPI first.  Until then, forget about CI template.  It is too early to think about how to embed your code into CI!__  You should make sure there is no dependency to the CI template, and it should be re-usable in other situations.  
+__If you write your service code in Python, you should deploy your package to PyPI first.  Until then, forget about CI template.  It is too early to think about how to embed your code into CI.__  You should make sure there is no dependency to the CI template, and it should be re-usable in other situations.  
 
 If you are not familiar with PyPI, you can read these instructions:
 
-* [The Hitchhiker’s Guide to Packaging](https://the-hitchhikers-guide-to-packaging.readthedocs.org/en/latest/) - __A MUST Read for the first time package developer__
+* [The Hitchhiker’s Guide to Packaging](https://the-hitchhikers-guide-to-packaging.readthedocs.org/en/latest/)
+    * __A MUST READ for the first time package developers!__
 * [How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
 
 
 #### Example: Heat Diffusion Tool
-This is a service in the template.
+This is an example service called in the CI template.  The first task I've done was create a reusable Python library from existing code base.
 
 * [hdsubnetfinder 0.2.2](https://pypi.python.org/pypi/hdsubnetfinder)
+* [hdsubnetfinder Source Code](https://github.com/idekerlab/hdsubnetfinder)
 
+As you can see, there is absolutely NO relationship between this library and CI template.  This is the most important idea you need to understand.  __Writing a service for Cytoscape CI DOES NOT mean write CI-depednent service code.__  At the beginning, the most important thing you need to do is writing a clean, simple library for your problem.
+
+Please write your Python service code as a standard PyPI package.  Then it can be used in many situations.  Calling it from CI template is just one use case among all possible use cases of your library.
 
 
 ### Java
 (TBD)
 
 ### All Others
+Although we have only two CI templates (Python and Java), you can use all kinds of other languages.  Why?
 
+#### Calling a service as an external process
+Python and other programming languages has functions to call external applications as child processes:
+
+* [subprocess — Subprocess management](https://docs.python.org/3.5/library/subprocess.html)
+
+CI template uses this mechanism to call existing applications to  
+
+The point is, __if you implement your service as a UNIX command-line tool, it call be called from the template.__  For example, if you want to use ___wc___ command discussed above, 
+
+More details will be discussed later. 
 
 
 ## Summary
