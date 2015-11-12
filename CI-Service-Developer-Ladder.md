@@ -4,10 +4,12 @@ This is an instruction how to develop and deploy your service using this CI temp
 __Start from the last item in the list!__
 
 ### Important Note
-__DO NOT__ try to develop your own service within this template!  It is the last step of your development.  The point of this template is demonstrating how existing tools can be deployed as a RESTful service.
+__DO NOT__ try to develop your own service within this template!  It is the last step of your development.  The point of this template is demonstrating how existing tools can be deployed as RESTful services.  This means ___you should have a complete tool/function to do your work before embedding your code into this template___.  It is the worst idea to develop your function inside this template.
+
+Please read the following how to start. 
 
 ## Ladder
 
 * Deploy the Service to Production Environment
 * Create a library to be called as service
-* Define your service __&larr; Start from here__ 
+* [Define your service]() __&larr; Start from here__
