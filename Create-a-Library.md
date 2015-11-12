@@ -30,10 +30,22 @@ __Your function or tool should work like this, i.e., it should take a simple inp
       16      76     536 README.md
 ```
 
-## Tips
+
+
+## Tips for Specific Programming Languages
 
 
 ### Python 
 
 
 
+## Summary
+* You can write your tool or library in any programming languages
+* The code should be completely independent from this CI template
+* Writing your service as a UNIX command line tool is a good idea
+* Build your code as an standard format for the language
+    * Python users - Deploy your package to PyPI
+    * Java users - Pack everything into a single JAR
+    * JavaScript users - Package your code as a npm
+    * Go users - make it callable from command line 
+        * [This](https://github.com/codegangsta/cli) is a great template to write stand-alone command line tool in Go
