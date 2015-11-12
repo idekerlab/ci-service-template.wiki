@@ -26,8 +26,8 @@ __Your function or tool should work like this, i.e., it should take a simple inp
 
 
 ```bash
-❯❯❯ wc README.md                                                                                                                                                                                                                         ✱    16      76     536 README.md
-
+❯❯❯ wc README.md
+      16      76     536 README.md
 ```
 
 ## Tips
