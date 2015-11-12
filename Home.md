@@ -5,9 +5,9 @@
 ----
 
 ## IMPORTANT NOTICE
-__11/12/2015: New: [CI Developer's Ladder]()__
-__10/27/2015: Wiki partially updated for new template.__
-__9/24/2015: This site is under major updates.  Please wait until I finish the updated instruction.__  
+* __11/12/2015: New: [CI Service Developer Ladder](CI-Service-Developer-Ladder)__
+* __10/27/2015: Wiki partially updated for new template.__
+* __9/24/2015: This site is under major updates.  Please wait until I finish the updated instruction.__  
 
 ----
 
