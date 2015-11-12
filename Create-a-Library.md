@@ -47,14 +47,20 @@ Again, you can use ___any___ programming language of your choice, but there are 
 At this point, you don't have to worry about this.  All you have to do is write your service code as a reusable library.
 
 ### Python 
-The standard way to write Python tool is package your functions into a PyPI installable packages.
+The standard way to write Python tool is packing your functions as a PyPI-installable package.  Once you publish it to [PyPI repository](https://pypi.python.org/pypi), all Python users can install your tool with one command.
 
+__If you write your service code in Python, you should deploy your package to PyPI first.  Until then, forget about CI template.  It is too early to think about how to embed your code into CI!__  You should make sure there is no dependency to the CI template, and it should be re-usable in other situations.  
+
+If you are not familiar with PyPI, you can read these instructions:
+
+* [The Hitchhiker’s Guide to Packaging](https://the-hitchhikers-guide-to-packaging.readthedocs.org/en/latest/) - __A MUST Read for the first time package developer__
 * [How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
 
-__If you write your service in Python, you should deploy your package to PyPI first.  Until then, forget about CI template.  It is too early to think about how to embed your code into CI!__  You should make sure there is no dependency to the CI template, and it should be re-usable in other situations.  
 
 #### Example: Heat Diffusion Tool
+This is a service in the template.
 
+* [hdsubnetfinder 0.2.2](https://pypi.python.org/pypi/hdsubnetfinder)
 
 
 
@@ -68,6 +74,8 @@ __If you write your service in Python, you should deploy your package to PyPI fi
 ## Summary
 * __FORGET ABOUT CI TEMPLATE.  IT IS TOO EARLY TO WORRY ABOUT IT!!!__
 * __DO NOT touch CI template code yet__
+* Write your code as a reusable component
+    * It should work as an independent library or command line tool
 * You can write your tool or library in any programming languages
 * The code should be completely independent from this CI template
 * Writing your service as a UNIX command line tool is a good idea
