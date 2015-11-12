@@ -15,3 +15,12 @@ Please read the following section to learn how to start.
 * Embed your service into CI template code
 * [Create a tool/library to be called as a service](Create-a-Library)
 * [Define your service](Define-your-Service) __&larr; Start from here__
+
+
+### Other Documents
+#### Developing Your Own Services
+* [Create your own service](Create-New-Service)
+* [Testing and Debugging](Test-and-Debug-Services)
+
+#### Deployment
+* [Deploy your service to production environment](Deploy-Services)
