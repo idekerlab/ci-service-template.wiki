@@ -49,7 +49,9 @@ At this point, you don't have to worry about this.  All you have to do is write 
 ### Python 
 The standard way to write Python tool is package your functions into a PyPI installable packages.
 
-__If you write your service in Python, you should deploy your package to PyPI.  Until then, forget about GI template.  It is too early to think about how to embed your code into CI!__  
+* [How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
+
+__If you write your service in Python, you should deploy your package to PyPI first.  Until then, forget about CI template.  It is too early to think about how to embed your code into CI!__  You should make sure there is no dependency to the CI template, and it should be re-usable in other situations.  
 
 #### Example: Heat Diffusion Tool
 
@@ -64,6 +66,7 @@ __If you write your service in Python, you should deploy your package to PyPI.  
 
 
 ## Summary
+* __FORGET ABOUT CI TEMPLATE.  IT IS TOO EARLY TO WORRY ABOUT IT!!!__
 * __DO NOT touch CI template code yet__
 * You can write your tool or library in any programming languages
 * The code should be completely independent from this CI template
