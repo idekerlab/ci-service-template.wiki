@@ -66,6 +66,25 @@ This is an example service called in the CI template.  The first task I've done 
 
 As you can see, there is absolutely NO relationship between this library and CI template.  This is the most important idea you need to understand.  __Writing a service for Cytoscape CI DOES NOT mean write CI-depednent service code.__  At the beginning, the most important thing you need to do is writing a clean, simple library for your problem.
 
+Here is an example code for using this HD finder library:
+```python
+from hdsubnetfinder.kernel.kernel_generator import KernelGenerator
+from hdsubnetfinder.subnetwork.sub_network_finder import SubNetworkFinder
+from hdsubnetfinder.kernel import kernel_util
+
+# Sample network file in SIF format
+network_file = 'http://chianti.ucsd.edu/~kono/ci/data/HumanNet.v1.symbol.sif'
+
+# Create a kernel generator
+generator = KernelGenerator()
+
+# Create Kernel Object from the sample network
+kernel = generator.create_kernel(network_file)
+
+# If necessary you can save it in a file
+kernel_util.write_kernel(kernel, 'human_net.kernel.symbol.txt')
+```
+
 Please write your Python service code as a standard PyPI package.  Then it can be used in many situations.  Calling it from CI template is just one use case among all possible use cases of your library.
 
 
