@@ -49,6 +49,8 @@ At this point, you don't have to worry about this.  All you have to do is write 
 ### Python 
 The standard way to write Python tool is package your functions into a PyPI installable packages.
 
+__If you write your service in Python, you should deploy your package to PyPI.  Until then, forget about GI template.  It is too early to think about how to embed your code into CI!__  
+
 #### Example: Heat Diffusion Tool
 
 
