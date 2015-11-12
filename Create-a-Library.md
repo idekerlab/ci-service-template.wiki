@@ -112,6 +112,18 @@ The point is, __if you implement your service as a UNIX command-line tool, it ca
 wc -l $1 | awk '{print $1}'
 ```
 
+And you can do same thing for your service.  If you have a command line tool to convert [CX]() JSON stream into [Cytoscape.js]() JSON file, your caller script can be something like:
+
+```bash
+#!/usr/bin/env bash
+input_cx_file=$1
+target_cytoscapejs_file=$2
+
+cx2cytoscapejs $input_cx_file > $target_cytoscapejs_file
+```
+
+The point is, make sure your program can be called as a command line tool.  Then it is easy to embed your service code into CI template.
+
 More details will be discussed later. 
 
 
