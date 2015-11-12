@@ -31,19 +31,9 @@ To implement Cytoscape CI services with this template, you need to learn some mo
     * [Installing Docker](How-to-Install-Docker)
 
 ## CI Developer Ladder
-This document is designed to learn how to develop new RESTful services step-by-step.  Please read this Document first!
+This document is designed to learn how to develop new CI RESTful services step-by-step.  Please read this document first!
 
 * [Cytoscape CI Developer Ladder](CI-Service-Developer-Ladder)
 
-## Building Development Environment 
-* [Running template service on Docker](Run-Sample-Service)
-
-## Developing Your Own Services
-* [Create your own service](Create-New-Service)
-* [Testing and Debugging](Test-and-Debug-Services)
-
-## Deployment
-* [Deploy your service to production environment](Deploy-Services)
-
-## Note
+### Note
 This project is still pre-alpha and experimental.  If you find any problems, please let me know (kono ucsd edu).
