@@ -11,5 +11,7 @@ Please read the following how to start.
 ## Ladder
 
 * Deploy the Service to Production Environment
-* [Create a tool/library to be called as a service]()
+* Test services with Docker and Jupyter Notebook
+* Embed your service into template
+* [Create a tool/library to be called as a service](Create-a-Library)
 * [Define your service](Define-your-Service) __&larr; Start from here__
