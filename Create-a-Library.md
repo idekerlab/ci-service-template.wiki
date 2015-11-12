@@ -3,6 +3,37 @@ Once you define the goal of your service, the next step is implementing it as a 
 
 ## Best Practices
 
+You can learn a lot from old UNIX command line tools.
+
+### Example: wc
+___wc___ is a tool to read stream of texts and display number of word, line, character, and bytes.  Here is the output of _man_ for the command: 
+
+```
+WC(1)                     BSD General Commands Manual                    WC(1)
+
+NAME
+     wc -- word, line, character, and byte count
+
+SYNOPSIS
+     wc [-clmw] [file ...]
+
+DESCRIPTION
+     The wc utility displays the number of lines, words, and bytes contained in each input file, or standard input (if no file is specified) to the standard output.  A line is defined as a string of characters delimited by a <newline> character.  Characters
+     beyond the final <newline> character will not be included in the line count.
+```
+
+__Your function or tool should work like this, i.e., it should take a simple input, and returns a result.__
+
+
+```bash
+❯❯❯ wc README.md                                                                                                                                                                                                                         ✱    16      76     536 README.md
+
+```
+
+## Tips
+
+
+### Python 
 
 
 
