@@ -33,9 +33,7 @@ To implement Cytoscape CI services with this template, you need to learn some mo
 ## CI Developer Ladder
 This document is designed to learn how to develop new RESTful services step-by-step.  Please read this Document first!
 
-* [Cytoscape CI Developer Ladder]()
-
-
+* [Cytoscape CI Developer Ladder](CI-Service-Developer-Ladder)
 
 ## Building Development Environment 
 * [Running template service on Docker](Run-Sample-Service)
